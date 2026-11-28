@@ -1,15 +1,15 @@
 {
   "items": {
     "monitor:riot-primer": {
-      "hash": "d193a442385a937dac993f0a3ad5fd1007c0e96b5c1d449f53b547996b2acf69",
+      "hash": "ce51abdfaa8d3666bb0a3daabce8bf3097c2efc02f31c917cd3b4a43b2b1c112",
       "checkedDay": "2026-11-28"
     },
     "monitor:wtt-french": {
-      "hash": "3b971ba066b4d64195b8f956e4ab0c59b299a7dbda675650da50925b33285077",
+      "hash": "2ddd53536a063e7af36288684a0c3a6a374f003cbedb68da86b005ea113ecca5",
       "checkedDay": "2026-11-28"
     },
     "monitor:f1-us": {
-      "hash": "cbf4b6a99eab831fb27cf5a44330174fccde943cb9ed592975679e2d07e501af",
+      "hash": "7cf016a67e7d850a3eb86fe174d1684322bb9507676cf119d7457dd6eaa75cf6",
       "checkedDay": "2026-11-28"
     },
     "monitor:nfl-time": {
@@ -17,7 +17,7 @@
       "checkedDay": "2026-10-26"
     },
     "monitor:f1-mx": {
-      "hash": "1674a305d38f9858a4eab2e194677a0bc393ea9e0baf85f69e20d030615f3a96",
+      "hash": "a1851c82404303d1617ee115b7bdfa5036655b30d564feb3cdd3af569bdb12ea",
       "checkedDay": "2026-11-28"
     },
     "monitor:nfl-tv": {
@@ -166,7 +166,7 @@
       "editorialDone": false
     },
     "monitor:redbull-live-b71442187dfb": {
-      "hash": "b0b08d8239023e20ea6717d0be46707a82471bdb4077c17fba844fb09b4e2d25",
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "checkedDay": "2026-11-28"
     },
     "monitor:arte-concert-live": {
@@ -190,7 +190,7 @@
       "checkedDay": "2026-11-28"
     },
     "monitor:spacex-timings": {
-      "hash": "93db5fd64338fb7f1662c47dc24080ec4bb8dc63f4beb9ce0cb489d603cab918",
+      "hash": "8820dfd69603c5d5617bc0b538303ef124a86e74577e21f0b3ce16cdcfbdbd83",
       "checkedDay": "2026-11-28"
     },
     "monitor:cern-indico-1745596": {
@@ -214,7 +214,7 @@
       "checkedDay": "2026-11-28"
     },
     "monitor:space-devs-upcoming": {
-      "hash": "79291c715c40d7207e9283214dd28abc333d1e05ef0c03737e1472f1e568d40d",
+      "hash": "8cbf98e025499f6e86df9be867bb41b816b33b19ff925e090e277850feeb196a",
       "checkedDay": "2026-11-28"
     },
     "monitor:yt-rolandgarros": {
@@ -331,7 +331,7 @@
       "checkedDay": "2026-11-28"
     },
     "monitor:redbull-live-6a3df2d487e6": {
-      "hash": "fc2988207d62e9e74e96d72be036201492260b171906252ef20edf284bf7cf71",
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "checkedDay": "2026-11-28"
     },
     "twitch-domingo-32e342e341b5681f": {
@@ -528,7 +528,7 @@
       "checkedDay": "2026-11-28"
     },
     "monitor:redbull-live-8346cdb559a7": {
-      "hash": "b680e0f7a66fcb26e78c5b96864039de7ab7e0b95a42a20aefebdd09e4383ccb",
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "checkedDay": "2026-11-28"
     },
     "twitch-domingo-a35aaecb16d31e22": {
@@ -697,7 +697,7 @@
       "editorialDone": true
     },
     "monitor:redbull-live-020434f10819": {
-      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "hash": "50e2ba7fc175d13e45f5946ea34f0eae0ab6ecbe85887f31d65d75c05ca6367c",
       "checkedDay": "2026-11-28"
     },
     "eurovision-sport-182e51332ec54390": {
@@ -859,7 +859,7 @@
       "editorialDone": false
     },
     "monitor:redbull-live-265f397821aa": {
-      "hash": "dbffccca4189ef888328d6a5c5588be2d135fe5a48e6c8255cf5c368bb04cb00",
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "checkedDay": "2026-11-28"
     },
     "monitor:redbull-live-85d28dcb2150": {
@@ -1095,11 +1095,11 @@
       "checkedDay": "2026-11-28"
     },
     "monitor:redbull-live-89623a290073": {
-      "hash": "fe5e9342dce84f4cf153f1fa34448d14db468ae14c9ea5ae5dfb4f52efb23bca",
+      "hash": "89492845c3d6205c05ec2aabf911fc738fbfcb46155a710c294133d6ad347086",
       "checkedDay": "2026-11-28"
     },
     "monitor:redbull-live-c960c0a84102": {
-      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "hash": "9fc9626544386669a49930ce5e05e7597f4e31649c5a8998c806b66f81b27258",
       "checkedDay": "2026-11-28"
     },
     "monitor:redbull-live-986bd5599b7f": {
@@ -1127,7 +1127,7 @@
       "editorialDone": false
     },
     "monitor:redbull-live-bc6536b96a06": {
-      "hash": "95f1881fb41c63b33b8571be515309c7dda0cce84e39f22cafacb49a443c8260",
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "checkedDay": "2026-11-28"
     },
     "eurovision-sport-d6245f4c79ac6ea3": {
@@ -1171,6 +1171,26 @@
     },
     "eurovision-sport-7805b3e93594a997": {
       "hash": "26d5ce8db1d2d90bf4ee6506aacad363d1506d363031326c82d799eaa709e36c",
+      "checkedDay": "2026-11-28",
+      "editorialDone": false
+    },
+    "eurovision-sport-a92455dee1a703fb": {
+      "hash": "f3e2de609c053e7b12b887c105541e1f71ae5bb7a7e07c0e63e2f8619b8fe262",
+      "checkedDay": "2026-11-28",
+      "editorialDone": false
+    },
+    "eurovision-sport-f6df0992650364a6": {
+      "hash": "7cd055ab6f912b43a5022dbca97465ea16f7a9921c796437092193c423a98824",
+      "checkedDay": "2026-11-28",
+      "editorialDone": false
+    },
+    "eurovision-sport-604cf6c0b4a35dd2": {
+      "hash": "ea973748eb05eab7e749ac263e35d3d0717be0be94e4d573f0c92f76255994a4",
+      "checkedDay": "2026-11-28",
+      "editorialDone": false
+    },
+    "eurovision-sport-e12938756db9d8ac": {
+      "hash": "a25e3c484e2a0f728267d58ef211e06c0fe68914d38d80c2aef0035da8125f3d",
       "checkedDay": "2026-11-28",
       "editorialDone": false
     }
