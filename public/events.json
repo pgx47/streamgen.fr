@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "demo": false,
-  "updatedAt": "2026-12-04T01:11:03.420Z",
+  "updatedAt": "2026-12-04T13:56:43.584Z",
   "coverage": "Sélection non exhaustive. Collecte automatique des sessions WTT suivies, Eurovision Sport, NASA+, Twitch, VALORANT, PGL, Red Bull TV, france.tv sport, ARTE, SpaceX et conférences publiques du CERN. Les autres fiches restent issues de sources officielles avec vérification manuelle.",
   "events": [
     {
@@ -15963,11 +15963,11 @@
           "label": "Lichess · broadcast officiel",
           "url": "https://lichess.org/broadcast/prague-international-chess-festival-2027-futures/DOH73W7G",
           "sourceId": "lichess",
-          "collectedAt": "2026-12-04T01:11:03.420Z"
+          "collectedAt": "2026-12-04T13:56:42.191Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:11:03.420Z",
+      "lastVerified": "2026-12-04T13:56:42.191Z",
       "confirmation": "Tournoi listé dans l’API publique Lichess Broadcast",
       "schedule": [],
       "notes": [
@@ -16024,11 +16024,11 @@
           "label": "Lichess · broadcast officiel",
           "url": "https://lichess.org/broadcast/prague-international-chess-festival-2027-challengers/QXj3HEWi",
           "sourceId": "lichess",
-          "collectedAt": "2026-12-04T01:11:03.420Z"
+          "collectedAt": "2026-12-04T13:56:42.191Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:11:03.420Z",
+      "lastVerified": "2026-12-04T13:56:42.191Z",
       "confirmation": "Tournoi listé dans l’API publique Lichess Broadcast",
       "schedule": [],
       "notes": [
@@ -16085,11 +16085,11 @@
           "label": "Lichess · broadcast officiel",
           "url": "https://lichess.org/broadcast/prague-international-chess-festival-2027-masters/1VcAFMbQ",
           "sourceId": "lichess",
-          "collectedAt": "2026-12-04T01:11:03.420Z"
+          "collectedAt": "2026-12-04T13:56:42.191Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:11:03.420Z",
+      "lastVerified": "2026-12-04T13:56:42.191Z",
       "confirmation": "Tournoi listé dans l’API publique Lichess Broadcast",
       "schedule": [],
       "notes": [
@@ -17249,11 +17249,11 @@
           "label": "Oengus · marathon",
           "url": "https://oengus.io/marathon/RRLAT10",
           "sourceId": "oengus",
-          "collectedAt": "2026-12-02T21:39:14.492Z"
+          "collectedAt": "2026-12-04T13:56:43.584Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-02T21:39:14.492Z",
+      "lastVerified": "2026-12-04T13:56:43.584Z",
       "confirmation": "Marathon listé dans l’API publique Oengus",
       "schedule": [],
       "notes": [
@@ -17309,11 +17309,11 @@
           "label": "Oengus · marathon",
           "url": "https://oengus.io/marathon/dsr23",
           "sourceId": "oengus",
-          "collectedAt": "2026-12-02T21:39:14.492Z"
+          "collectedAt": "2026-12-04T13:56:43.584Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-02T21:39:14.492Z",
+      "lastVerified": "2026-12-04T13:56:43.584Z",
       "confirmation": "Marathon listé dans l’API publique Oengus",
       "schedule": [],
       "notes": [
@@ -17369,11 +17369,11 @@
           "label": "Oengus · marathon",
           "url": "https://oengus.io/marathon/bingow26",
           "sourceId": "oengus",
-          "collectedAt": "2026-12-02T21:39:14.492Z"
+          "collectedAt": "2026-12-04T13:56:43.584Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-02T21:39:14.492Z",
+      "lastVerified": "2026-12-04T13:56:43.584Z",
       "confirmation": "Marathon listé dans l’API publique Oengus",
       "schedule": [],
       "notes": [
@@ -17521,11 +17521,11 @@
           "label": "Oengus · marathon",
           "url": "https://oengus.io/marathon/P4P2026",
           "sourceId": "oengus",
-          "collectedAt": "2026-12-02T21:39:14.492Z"
+          "collectedAt": "2026-12-04T13:56:43.584Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-02T21:39:14.492Z",
+      "lastVerified": "2026-12-04T13:56:43.584Z",
       "confirmation": "Marathon listé dans l’API publique Oengus",
       "schedule": [],
       "notes": [
@@ -17627,11 +17627,11 @@
           "label": "Oengus · marathon",
           "url": "https://oengus.io/marathon/uksgred27",
           "sourceId": "oengus",
-          "collectedAt": "2026-12-02T21:39:14.492Z"
+          "collectedAt": "2026-12-04T13:56:43.584Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-02T21:39:14.492Z",
+      "lastVerified": "2026-12-04T13:56:43.584Z",
       "confirmation": "Marathon listé dans l’API publique Oengus",
       "schedule": [],
       "notes": [
@@ -17687,11 +17687,11 @@
           "label": "Oengus · marathon",
           "url": "https://oengus.io/marathon/WRMII",
           "sourceId": "oengus",
-          "collectedAt": "2026-12-02T21:39:14.492Z"
+          "collectedAt": "2026-12-04T13:56:43.584Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-02T21:39:14.492Z",
+      "lastVerified": "2026-12-04T13:56:43.584Z",
       "confirmation": "Marathon listé dans l’API publique Oengus",
       "schedule": [],
       "notes": [
@@ -17899,11 +17899,11 @@
           "label": "Oengus · marathon",
           "url": "https://oengus.io/marathon/RRR97",
           "sourceId": "oengus",
-          "collectedAt": "2026-12-02T21:39:14.492Z"
+          "collectedAt": "2026-12-04T13:56:43.584Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-02T21:39:14.492Z",
+      "lastVerified": "2026-12-04T13:56:43.584Z",
       "confirmation": "Marathon listé dans l’API publique Oengus",
       "schedule": [],
       "notes": [
@@ -26486,11 +26486,11 @@
           "label": "Oengus · marathon",
           "url": "https://oengus.io/marathon/stmsrwe26",
           "sourceId": "oengus",
-          "collectedAt": "2026-12-02T21:39:14.492Z"
+          "collectedAt": "2026-12-04T13:56:43.584Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-02T21:39:14.492Z",
+      "lastVerified": "2026-12-04T13:56:43.584Z",
       "confirmation": "Marathon listé dans l’API publique Oengus",
       "schedule": [],
       "notes": [
@@ -45606,11 +45606,11 @@
           "label": "Oengus · marathon",
           "url": "https://oengus.io/marathon/24hAnna2",
           "sourceId": "oengus",
-          "collectedAt": "2026-12-02T21:39:14.492Z"
+          "collectedAt": "2026-12-04T13:56:43.584Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-02T21:39:14.492Z",
+      "lastVerified": "2026-12-04T13:56:43.584Z",
       "confirmation": "Marathon listé dans l’API publique Oengus",
       "schedule": [],
       "notes": [
@@ -89353,11 +89353,11 @@
           "label": "Lichess · broadcast officiel",
           "url": "https://lichess.org/broadcast/european-rapid-blitz-chess-fischer-random-championships-2026-chess960/10x7NnFG",
           "sourceId": "lichess",
-          "collectedAt": "2026-12-04T01:11:03.420Z"
+          "collectedAt": "2026-12-04T13:56:42.191Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:11:03.420Z",
+      "lastVerified": "2026-12-04T13:56:42.191Z",
       "confirmation": "Tournoi listé dans l’API publique Lichess Broadcast",
       "schedule": [],
       "notes": [
@@ -89414,11 +89414,11 @@
           "label": "Lichess · broadcast officiel",
           "url": "https://lichess.org/broadcast/european-rapid-blitz-chess-fischer-random-championships-2026-blitz/uSQLkQdX",
           "sourceId": "lichess",
-          "collectedAt": "2026-12-04T01:11:03.420Z"
+          "collectedAt": "2026-12-04T13:56:42.191Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:11:03.420Z",
+      "lastVerified": "2026-12-04T13:56:42.191Z",
       "confirmation": "Tournoi listé dans l’API publique Lichess Broadcast",
       "schedule": [],
       "notes": [
@@ -89475,11 +89475,11 @@
           "label": "Lichess · broadcast officiel",
           "url": "https://lichess.org/broadcast/european-rapid-blitz-chess-fischer-random-championships-2026-rapid/eP0KCftf",
           "sourceId": "lichess",
-          "collectedAt": "2026-12-04T01:11:03.420Z"
+          "collectedAt": "2026-12-04T13:56:42.191Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:11:03.420Z",
+      "lastVerified": "2026-12-04T13:56:42.191Z",
       "confirmation": "Tournoi listé dans l’API publique Lichess Broadcast",
       "schedule": [],
       "notes": [
@@ -100193,11 +100193,11 @@
           "label": "Ponce · programme officiel",
           "url": "https://api.twitch.tv/helix/schedule/icalendar?broadcaster_id=50597026",
           "sourceId": "twitch-ponce",
-          "collectedAt": "2026-12-04T01:07:30.481Z"
+          "collectedAt": "2026-12-04T13:53:37.707Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:30.481Z",
+      "lastVerified": "2026-12-04T13:53:37.707Z",
       "confirmation": "Diffusion programmée par le diffuseur",
       "schedule": [],
       "notes": [
@@ -101646,11 +101646,11 @@
           "label": "Lichess · broadcast officiel",
           "url": "https://lichess.org/broadcast/london-chess-classic-2026-super-rapidplay/1V1OT8Fs",
           "sourceId": "lichess",
-          "collectedAt": "2026-12-04T01:11:03.420Z"
+          "collectedAt": "2026-12-04T13:56:42.191Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:11:03.420Z",
+      "lastVerified": "2026-12-04T13:56:42.191Z",
       "confirmation": "Tournoi listé dans l’API publique Lichess Broadcast",
       "schedule": [],
       "notes": [
@@ -101834,11 +101834,11 @@
           "label": "Ponce · programme officiel",
           "url": "https://api.twitch.tv/helix/schedule/icalendar?broadcaster_id=50597026",
           "sourceId": "twitch-ponce",
-          "collectedAt": "2026-12-04T01:07:30.481Z"
+          "collectedAt": "2026-12-04T13:53:37.707Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:30.481Z",
+      "lastVerified": "2026-12-04T13:53:37.707Z",
       "confirmation": "Diffusion programmée par le diffuseur",
       "schedule": [],
       "notes": [
@@ -103494,29 +103494,29 @@
           "label": "SpaceX · programme officiel",
           "url": "https://content.spacex.com/api/spacex-website/launches-page-tiles/upcoming",
           "sourceId": "spacex-upcoming",
-          "collectedAt": "2026-12-04T01:08:02.529Z"
+          "collectedAt": "2026-12-04T13:54:06.844Z"
         },
         {
           "sourceId": "spacex-timings",
           "label": "SpaceX · fenêtre horaire officielle",
           "url": "https://content.spacex.com/cms-assets/future_missions.json",
-          "collectedAt": "2026-12-04T01:08:02.529Z"
+          "collectedAt": "2026-12-04T13:54:06.844Z"
         },
         {
           "sourceId": "spacex-mission-mdachorus",
           "label": "SpaceX · annonce et webcast de cette mission",
           "url": "https://www.spacex.com/launches/mdachorus",
-          "collectedAt": "2026-12-04T01:08:02.529Z"
+          "collectedAt": "2026-12-04T13:54:06.844Z"
         },
         {
           "sourceId": "space-devs-upcoming",
           "label": "The Space Devs · calendrier des lancements",
           "url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=15&mode=detailed",
-          "collectedAt": "2026-12-04T01:08:02.529Z"
+          "collectedAt": "2026-12-04T13:54:06.844Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:08:02.529Z",
+      "lastVerified": "2026-12-04T13:54:06.844Z",
       "confirmation": "Fenêtre SpaceX recoupée avec The Space Devs",
       "schedule": [],
       "notes": [
@@ -103547,19 +103547,19 @@
         "schedule": {
           "url": "https://content.spacex.com/cms-assets/future_missions.json",
           "field": "PrimaryLaunchWindow.Open.Seconds",
-          "observedAt": "2026-12-04T01:08:02.529Z"
+          "observedAt": "2026-12-04T13:54:06.844Z"
         },
         "broadcast": {
           "url": "https://content.spacex.com/api/spacex-website/missions/mdachorus",
           "field": "webcasts",
-          "observedAt": "2026-12-04T01:08:02.529Z"
+          "observedAt": "2026-12-04T13:54:06.844Z"
         },
         "secondarySchedule": {
           "url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=15&mode=detailed",
           "launchId": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
           "start": "2026-12-04T12:55:00.000Z",
           "agreement": true,
-          "observedAt": "2026-12-04T01:08:02.529Z"
+          "observedAt": "2026-12-04T13:54:06.844Z"
         }
       },
       "corroboration": {
@@ -104269,11 +104269,11 @@
           "label": "ARTE Concert · programme officiel",
           "url": "https://www.arte.tv/fr/arte-concert/agenda/",
           "sourceId": "arte-concert-live",
-          "collectedAt": "2026-12-04T01:07:57.858Z"
+          "collectedAt": "2026-12-04T13:54:03.719Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:57.858Z",
+      "lastVerified": "2026-12-04T13:54:03.719Z",
       "confirmation": "Concert annoncé en direct par ARTE",
       "schedule": [],
       "notes": [
@@ -104299,13 +104299,13 @@
         "schedule": {
           "url": "https://www.arte.tv/fr/arte-concert/agenda/",
           "field": "availability.upcomingDate",
-          "observedAt": "2026-12-04T01:07:57.858Z"
+          "observedAt": "2026-12-04T13:54:03.719Z"
         },
         "broadcast": {
           "url": "https://www.arte.tv/fr/arte-concert/agenda/",
           "field": "availability.type",
           "value": "LIVESTREAM_WEB",
-          "observedAt": "2026-12-04T01:07:57.858Z"
+          "observedAt": "2026-12-04T13:54:03.719Z"
         }
       },
       "corroboration": {
@@ -106926,17 +106926,17 @@
           "label": "CERN · programme officiel",
           "url": "https://live.cern/api/private/v1/webcasts/?type=upcoming",
           "sourceId": "cern-webcast",
-          "collectedAt": "2026-12-04T01:07:57.858Z"
+          "collectedAt": "2026-12-04T13:54:03.719Z"
         },
         {
           "label": "CERN Indico · annonce de la conférence",
           "url": "https://indico.cern.ch/event/1734439/",
           "sourceId": "cern-indico-1734439",
-          "collectedAt": "2026-12-04T01:07:57.858Z"
+          "collectedAt": "2026-12-04T13:54:03.719Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:57.858Z",
+      "lastVerified": "2026-12-04T13:54:03.719Z",
       "confirmation": "Horaire recoupé : CERN Webcast et CERN Indico",
       "schedule": [],
       "notes": [
@@ -106960,18 +106960,18 @@
         "schedule": {
           "url": "https://live.cern/api/private/v1/webcasts/?type=upcoming",
           "field": "startDate",
-          "observedAt": "2026-12-04T01:07:57.858Z"
+          "observedAt": "2026-12-04T13:54:03.719Z"
         },
         "access": {
           "url": "https://live.cern/api/private/v1/webcasts/?type=upcoming",
           "field": "restricted",
           "value": false,
-          "observedAt": "2026-12-04T01:07:57.858Z"
+          "observedAt": "2026-12-04T13:54:03.719Z"
         },
         "announcement": {
           "url": "https://indico.cern.ch/event/1734439/",
           "start": "2026-12-08T08:00:00.000Z",
-          "observedAt": "2026-12-04T01:07:57.858Z"
+          "observedAt": "2026-12-04T13:54:03.719Z"
         }
       },
       "corroboration": {
@@ -109053,11 +109053,11 @@
           "label": "start.gg · page du tournoi",
           "url": "https://www.start.gg/tournament/citadel-3",
           "sourceId": "startgg",
-          "collectedAt": "2026-12-04T01:11:01.187Z"
+          "collectedAt": "2026-12-04T13:56:39.995Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:11:01.187Z",
+      "lastVerified": "2026-12-04T13:56:39.995Z",
       "confirmation": "Tournoi daté dans le calendrier start.gg",
       "schedule": [
         {
@@ -109770,11 +109770,11 @@
           "label": "Oengus · marathon",
           "url": "https://oengus.io/marathon/p4c27",
           "sourceId": "oengus",
-          "collectedAt": "2026-12-02T21:39:14.492Z"
+          "collectedAt": "2026-12-04T13:56:43.584Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-02T21:39:14.492Z",
+      "lastVerified": "2026-12-04T13:56:43.584Z",
       "confirmation": "Marathon listé dans l’API publique Oengus",
       "schedule": [],
       "notes": [
@@ -109975,13 +109975,13 @@
     {
       "id": "eurovision-sport-88bac919c68e10c6",
       "slug": "eurovision-sport-88bac919c68e10c6",
-      "title": "Hochfilzen | Femmes Poursuite 10 km",
+      "title": "Hochfilzen | Women 10KM Pursuit",
       "summary": "Biathlon : rendez-vous annoncé par Eurovision Sport. Consultez le programme et les conditions de diffusion sur la page officielle.",
       "category": "sport",
       "subcategory": "Biathlon",
       "date": "2026-12-05",
-      "start": "2026-12-05T11:10:20.000Z",
-      "end": "2026-12-05T12:10:20.000Z",
+      "start": "2026-12-05T11:05:00.000Z",
+      "end": "2026-12-05T12:25:20.000Z",
       "sourceTimezone": "UTC",
       "participants": [],
       "frenchPresence": null,
@@ -110007,11 +110007,11 @@
           "label": "Eurovision Sport · programme officiel",
           "url": "https://eurovisionsport.com/en/home",
           "sourceId": "eurovision-sport",
-          "collectedAt": "2026-12-02T21:36:27.860Z"
+          "collectedAt": "2026-12-04T13:53:37.707Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-02T21:36:27.860Z",
+      "lastVerified": "2026-12-04T13:53:37.707Z",
       "confirmation": "Diffusion programmée par le diffuseur",
       "schedule": [],
       "notes": [
@@ -110066,11 +110066,11 @@
           "label": "Eurovision Sport · programme officiel",
           "url": "https://eurovisionsport.com/en/home",
           "sourceId": "eurovision-sport",
-          "collectedAt": "2026-12-02T21:36:27.860Z"
+          "collectedAt": "2026-12-04T13:53:37.707Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-02T21:36:27.860Z",
+      "lastVerified": "2026-12-04T13:53:37.707Z",
       "confirmation": "Diffusion programmée par le diffuseur",
       "schedule": [],
       "notes": [
@@ -110191,11 +110191,11 @@
           "label": "Oengus · marathon",
           "url": "https://oengus.io/marathon/SRMZX",
           "sourceId": "oengus",
-          "collectedAt": "2026-12-02T21:39:14.492Z"
+          "collectedAt": "2026-12-04T13:56:43.584Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-02T21:39:14.492Z",
+      "lastVerified": "2026-12-04T13:56:43.584Z",
       "confirmation": "Marathon listé dans l’API publique Oengus",
       "schedule": [],
       "notes": [
@@ -110219,13 +110219,13 @@
     {
       "id": "eurovision-sport-48de13711afe442e",
       "slug": "eurovision-sport-48de13711afe442e",
-      "title": "Hochfilzen | Hommes Poursuite 12,5 km",
+      "title": "Hochfilzen | Men 12,5KM Pursuit",
       "summary": "Biathlon : rendez-vous annoncé par Eurovision Sport. Consultez le programme et les conditions de diffusion sur la page officielle.",
       "category": "sport",
       "subcategory": "Biathlon",
       "date": "2026-12-05",
       "start": "2026-12-05T13:20:20.000Z",
-      "end": "2026-12-05T14:25:20.000Z",
+      "end": "2026-12-05T14:40:20.000Z",
       "sourceTimezone": "UTC",
       "participants": [],
       "frenchPresence": null,
@@ -110251,11 +110251,11 @@
           "label": "Eurovision Sport · programme officiel",
           "url": "https://eurovisionsport.com/en/home",
           "sourceId": "eurovision-sport",
-          "collectedAt": "2026-12-02T21:36:27.860Z"
+          "collectedAt": "2026-12-04T13:53:37.707Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-02T21:36:27.860Z",
+      "lastVerified": "2026-12-04T13:53:37.707Z",
       "confirmation": "Diffusion programmée par le diffuseur",
       "schedule": [],
       "notes": [
@@ -110310,11 +110310,11 @@
           "label": "Eurovision Sport · programme officiel",
           "url": "https://eurovisionsport.com/en/home",
           "sourceId": "eurovision-sport",
-          "collectedAt": "2026-12-02T21:36:27.860Z"
+          "collectedAt": "2026-12-04T13:53:37.707Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-02T21:36:27.860Z",
+      "lastVerified": "2026-12-04T13:53:37.707Z",
       "confirmation": "Diffusion programmée par le diffuseur",
       "schedule": [],
       "notes": [
@@ -110428,11 +110428,11 @@
           "label": "ZeratoR · programme officiel",
           "url": "https://api.twitch.tv/helix/schedule/icalendar?broadcaster_id=41719107",
           "sourceId": "twitch-zerator",
-          "collectedAt": "2026-12-04T01:07:30.481Z"
+          "collectedAt": "2026-12-04T13:53:37.707Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:30.481Z",
+      "lastVerified": "2026-12-04T13:53:37.707Z",
       "confirmation": "Diffusion programmée par le diffuseur",
       "schedule": [],
       "notes": [
@@ -110546,11 +110546,11 @@
           "label": "ZeratoR · programme officiel",
           "url": "https://api.twitch.tv/helix/schedule/icalendar?broadcaster_id=41719107",
           "sourceId": "twitch-zerator",
-          "collectedAt": "2026-12-04T01:07:30.481Z"
+          "collectedAt": "2026-12-04T13:53:37.707Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:30.481Z",
+      "lastVerified": "2026-12-04T13:53:37.707Z",
       "confirmation": "Diffusion programmée par le diffuseur",
       "schedule": [],
       "notes": [
@@ -112118,11 +112118,11 @@
           "label": "Oengus · marathon",
           "url": "https://oengus.io/marathon/SpeedSound",
           "sourceId": "oengus",
-          "collectedAt": "2026-12-02T21:39:14.492Z"
+          "collectedAt": "2026-12-04T13:56:43.584Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-02T21:39:14.492Z",
+      "lastVerified": "2026-12-04T13:56:43.584Z",
       "confirmation": "Marathon listé dans l’API publique Oengus",
       "schedule": [],
       "notes": [
@@ -112237,11 +112237,11 @@
           "label": "Domingo · programme officiel",
           "url": "https://api.twitch.tv/helix/schedule/icalendar?broadcaster_id=40063341",
           "sourceId": "twitch-domingo",
-          "collectedAt": "2026-12-04T01:07:30.481Z"
+          "collectedAt": "2026-12-04T13:53:37.707Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:30.481Z",
+      "lastVerified": "2026-12-04T13:53:37.707Z",
       "confirmation": "Diffusion programmée par le diffuseur",
       "schedule": [],
       "notes": [
@@ -112591,11 +112591,11 @@
           "label": "Ponce · programme officiel",
           "url": "https://api.twitch.tv/helix/schedule/icalendar?broadcaster_id=50597026",
           "sourceId": "twitch-ponce",
-          "collectedAt": "2026-12-04T01:07:30.481Z"
+          "collectedAt": "2026-12-04T13:53:37.707Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:30.481Z",
+      "lastVerified": "2026-12-04T13:53:37.707Z",
       "confirmation": "Diffusion programmée par le diffuseur",
       "schedule": [],
       "notes": [
@@ -112747,11 +112747,11 @@
           "label": "Ponce · programme officiel",
           "url": "https://api.twitch.tv/helix/schedule/icalendar?broadcaster_id=50597026",
           "sourceId": "twitch-ponce",
-          "collectedAt": "2026-12-04T01:07:30.481Z"
+          "collectedAt": "2026-12-04T13:53:37.707Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:30.481Z",
+      "lastVerified": "2026-12-04T13:53:37.707Z",
       "confirmation": "Diffusion programmée par le diffuseur",
       "schedule": [],
       "notes": [
@@ -112903,11 +112903,11 @@
           "label": "Ultia · programme officiel",
           "url": "https://api.twitch.tv/helix/schedule/icalendar?broadcaster_id=68594999",
           "sourceId": "twitch-ultia",
-          "collectedAt": "2026-12-04T01:07:30.481Z"
+          "collectedAt": "2026-12-04T13:53:37.707Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:30.481Z",
+      "lastVerified": "2026-12-04T13:53:37.707Z",
       "confirmation": "Diffusion programmée par le diffuseur",
       "schedule": [],
       "notes": [
@@ -113021,11 +113021,11 @@
           "label": "Ultia · programme officiel",
           "url": "https://api.twitch.tv/helix/schedule/icalendar?broadcaster_id=68594999",
           "sourceId": "twitch-ultia",
-          "collectedAt": "2026-12-04T01:07:30.481Z"
+          "collectedAt": "2026-12-04T13:53:37.707Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:30.481Z",
+      "lastVerified": "2026-12-04T13:53:37.707Z",
       "confirmation": "Diffusion programmée par le diffuseur",
       "schedule": [],
       "notes": [
@@ -113201,11 +113201,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -113228,12 +113228,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -113246,8 +113246,8 @@
     {
       "id": "riot-valorant-18c7f92a25e00292",
       "slug": "riot-valorant-18c7f92a25e00292",
-      "title": "VALORANT · Europe — Barça Esports vs F9 Eicar",
-      "summary": "Europe : Barça Esports face à F9 Eicar. Consultez le calendrier officiel pour les changements de programme.",
+      "title": "VALORANT · Europe — F9 Eicar vs Barça Esports",
+      "summary": "Europe : F9 Eicar face à Barça Esports. Consultez le calendrier officiel pour les changements de programme.",
       "category": "esport",
       "subcategory": "VALORANT",
       "date": "2026-12-04",
@@ -113255,8 +113255,8 @@
       "end": null,
       "sourceTimezone": "UTC",
       "participants": [
-        "Barça Esports",
-        "F9 Eicar"
+        "F9 Eicar",
+        "Barça Esports"
       ],
       "frenchPresence": null,
       "frenchNote": "Non renseignée par la source",
@@ -113267,11 +113267,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -113294,12 +113294,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -114536,11 +114536,11 @@
           "label": "start.gg · page du tournoi",
           "url": "https://www.start.gg/tournament/dawnpath-s2-07",
           "sourceId": "startgg",
-          "collectedAt": "2026-12-04T01:11:01.187Z"
+          "collectedAt": "2026-12-04T13:56:39.995Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:11:01.187Z",
+      "lastVerified": "2026-12-04T13:56:39.995Z",
       "confirmation": "Tournoi daté dans le calendrier start.gg",
       "schedule": [
         {
@@ -115032,11 +115032,11 @@
           "label": "Oengus · marathon",
           "url": "https://oengus.io/marathon/ff-autism",
           "sourceId": "oengus",
-          "collectedAt": "2026-12-02T21:39:14.492Z"
+          "collectedAt": "2026-12-04T13:56:43.584Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-02T21:39:14.492Z",
+      "lastVerified": "2026-12-04T13:56:43.584Z",
       "confirmation": "Marathon listé dans l’API publique Oengus",
       "schedule": [],
       "notes": [
@@ -115060,8 +115060,8 @@
     {
       "id": "riot-valorant-1fb4f44e1dbffad2",
       "slug": "riot-valorant-1fb4f44e1dbffad2",
-      "title": "VALORANT · Brazil — 2GAME Esports vs ELEVATE",
-      "summary": "Brazil : 2GAME Esports face à ELEVATE. Consultez le calendrier officiel pour les changements de programme.",
+      "title": "VALORANT · Brazil — ELEVATE vs 2GAME Esports",
+      "summary": "Brazil : ELEVATE face à 2GAME Esports. Consultez le calendrier officiel pour les changements de programme.",
       "category": "esport",
       "subcategory": "VALORANT",
       "date": "2026-12-04",
@@ -115069,8 +115069,8 @@
       "end": null,
       "sourceTimezone": "UTC",
       "participants": [
-        "2GAME Esports",
-        "ELEVATE"
+        "ELEVATE",
+        "2GAME Esports"
       ],
       "frenchPresence": null,
       "frenchNote": "Non renseignée par la source",
@@ -115081,11 +115081,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -115108,12 +115108,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -115147,11 +115147,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -115174,12 +115174,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -115213,11 +115213,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -115240,12 +115240,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -115292,17 +115292,17 @@
           "label": "CERN · programme officiel",
           "url": "https://live.cern/api/private/v1/webcasts/?type=upcoming",
           "sourceId": "cern-webcast",
-          "collectedAt": "2026-12-04T01:07:57.858Z"
+          "collectedAt": "2026-12-04T13:54:03.719Z"
         },
         {
           "label": "CERN Indico · annonce de la conférence",
           "url": "https://indico.cern.ch/event/1759041/",
           "sourceId": "cern-indico-1759041",
-          "collectedAt": "2026-12-04T01:07:57.858Z"
+          "collectedAt": "2026-12-04T13:54:03.719Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:57.858Z",
+      "lastVerified": "2026-12-04T13:54:03.719Z",
       "confirmation": "Horaire recoupé : CERN Webcast et CERN Indico",
       "schedule": [],
       "notes": [
@@ -115326,18 +115326,18 @@
         "schedule": {
           "url": "https://live.cern/api/private/v1/webcasts/?type=upcoming",
           "field": "startDate",
-          "observedAt": "2026-12-04T01:07:57.858Z"
+          "observedAt": "2026-12-04T13:54:03.719Z"
         },
         "access": {
           "url": "https://live.cern/api/private/v1/webcasts/?type=upcoming",
           "field": "restricted",
           "value": false,
-          "observedAt": "2026-12-04T01:07:57.858Z"
+          "observedAt": "2026-12-04T13:54:03.719Z"
         },
         "announcement": {
           "url": "https://indico.cern.ch/event/1759041/",
           "start": "2026-12-08T10:00:00.000Z",
-          "observedAt": "2026-12-04T01:07:57.858Z"
+          "observedAt": "2026-12-04T13:54:03.719Z"
         }
       },
       "corroboration": {
@@ -115741,11 +115741,11 @@
           "label": "Ponce · programme officiel",
           "url": "https://api.twitch.tv/helix/schedule/icalendar?broadcaster_id=50597026",
           "sourceId": "twitch-ponce",
-          "collectedAt": "2026-12-04T01:07:30.481Z"
+          "collectedAt": "2026-12-04T13:53:37.707Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:30.481Z",
+      "lastVerified": "2026-12-04T13:53:37.707Z",
       "confirmation": "Diffusion programmée par le diffuseur",
       "schedule": [],
       "notes": [
@@ -115787,8 +115787,8 @@
     {
       "id": "riot-valorant-2edf180aee4fbdf1",
       "slug": "riot-valorant-2edf180aee4fbdf1",
-      "title": "VALORANT · Brazil — MAFIOSOS vs TEAM SOLID",
-      "summary": "Brazil : MAFIOSOS face à TEAM SOLID. Consultez le calendrier officiel pour les changements de programme.",
+      "title": "VALORANT · Brazil — TEAM SOLID vs MAFIOSOS",
+      "summary": "Brazil : TEAM SOLID face à MAFIOSOS. Consultez le calendrier officiel pour les changements de programme.",
       "category": "esport",
       "subcategory": "VALORANT",
       "date": "2026-12-05",
@@ -115796,8 +115796,8 @@
       "end": null,
       "sourceTimezone": "UTC",
       "participants": [
-        "MAFIOSOS",
-        "TEAM SOLID"
+        "TEAM SOLID",
+        "MAFIOSOS"
       ],
       "frenchPresence": null,
       "frenchNote": "Non renseignée par la source",
@@ -115808,11 +115808,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -115835,12 +115835,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -115853,16 +115853,17 @@
     {
       "id": "riot-valorant-b7c98e2b3a575747",
       "slug": "riot-valorant-b7c98e2b3a575747",
-      "title": "VALORANT · North America — Knockouts",
-      "summary": "North America : affiche encore à confirmer. Consultez le calendrier officiel pour les changements de programme.",
+      "title": "VALORANT · North America — Shopify Rebellion Black vs Oafs",
+      "summary": "North America : Shopify Rebellion Black face à Oafs. Consultez le calendrier officiel pour les changements de programme.",
       "category": "esport",
       "subcategory": "VALORANT",
       "date": "2026-12-05",
-      "start": "2026-12-05T00:30:00.000Z",
+      "start": "2026-12-05T02:00:00.000Z",
       "end": null,
       "sourceTimezone": "UTC",
       "participants": [
-        "Shopify Rebellion Black"
+        "Shopify Rebellion Black",
+        "Oafs"
       ],
       "frenchPresence": null,
       "frenchNote": "Non renseignée par la source",
@@ -115873,11 +115874,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -115900,12 +115901,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -115939,11 +115940,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -115966,12 +115967,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -115984,8 +115985,8 @@
     {
       "id": "riot-valorant-a03c0c63c62f5ca1",
       "slug": "riot-valorant-a03c0c63c62f5ca1",
-      "title": "VALORANT · Japan — MURASH GAMING vs REJECT",
-      "summary": "Japan : MURASH GAMING face à REJECT. Consultez le calendrier officiel pour les changements de programme.",
+      "title": "VALORANT · Japan — REJECT vs MURASH GAMING",
+      "summary": "Japan : REJECT face à MURASH GAMING. Consultez le calendrier officiel pour les changements de programme.",
       "category": "esport",
       "subcategory": "VALORANT",
       "date": "2026-12-05",
@@ -115993,8 +115994,8 @@
       "end": null,
       "sourceTimezone": "UTC",
       "participants": [
-        "MURASH GAMING",
-        "REJECT"
+        "REJECT",
+        "MURASH GAMING"
       ],
       "frenchPresence": null,
       "frenchNote": "Non renseignée par la source",
@@ -116005,11 +116006,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -116032,12 +116033,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -116050,15 +116051,18 @@
     {
       "id": "riot-valorant-1f3951260e34ad19",
       "slug": "riot-valorant-1f3951260e34ad19",
-      "title": "VALORANT · Korea — Knockouts",
-      "summary": "Korea : affiche encore à confirmer. Consultez le calendrier officiel pour les changements de programme.",
+      "title": "VALORANT · Korea — VARREL vs Not Outdone Anywhere",
+      "summary": "Korea : VARREL face à Not Outdone Anywhere. Consultez le calendrier officiel pour les changements de programme.",
       "category": "esport",
       "subcategory": "VALORANT",
       "date": "2026-12-05",
       "start": "2026-12-05T08:00:00.000Z",
       "end": null,
       "sourceTimezone": "UTC",
-      "participants": [],
+      "participants": [
+        "VARREL",
+        "Not Outdone Anywhere"
+      ],
       "frenchPresence": null,
       "frenchNote": "Non renseignée par la source",
       "organizer": "Riot Games",
@@ -116068,11 +116072,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -116095,12 +116099,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -116113,8 +116117,8 @@
     {
       "id": "riot-valorant-45c28300852fd0f8",
       "slug": "riot-valorant-45c28300852fd0f8",
-      "title": "VALORANT · Japan — SCARZ vs QT DIG ∞",
-      "summary": "Japan : SCARZ face à QT DIG ∞. Consultez le calendrier officiel pour les changements de programme.",
+      "title": "VALORANT · Japan — QT DIG ∞ vs SCARZ",
+      "summary": "Japan : QT DIG ∞ face à SCARZ. Consultez le calendrier officiel pour les changements de programme.",
       "category": "esport",
       "subcategory": "VALORANT",
       "date": "2026-12-05",
@@ -116122,8 +116126,8 @@
       "end": null,
       "sourceTimezone": "UTC",
       "participants": [
-        "SCARZ",
-        "QT DIG ∞"
+        "QT DIG ∞",
+        "SCARZ"
       ],
       "frenchPresence": null,
       "frenchNote": "Non renseignée par la source",
@@ -116134,11 +116138,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -116161,12 +116165,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -116179,8 +116183,8 @@
     {
       "id": "riot-valorant-6da419e0bc666ee5",
       "slug": "riot-valorant-6da419e0bc666ee5",
-      "title": "VALORANT · Europe — CGN Esports vs Mandatory",
-      "summary": "Europe : CGN Esports face à Mandatory. Consultez le calendrier officiel pour les changements de programme.",
+      "title": "VALORANT · Europe — Mandatory vs CGN Esports",
+      "summary": "Europe : Mandatory face à CGN Esports. Consultez le calendrier officiel pour les changements de programme.",
       "category": "esport",
       "subcategory": "VALORANT",
       "date": "2026-12-05",
@@ -116188,8 +116192,8 @@
       "end": null,
       "sourceTimezone": "UTC",
       "participants": [
-        "CGN Esports",
-        "Mandatory"
+        "Mandatory",
+        "CGN Esports"
       ],
       "frenchPresence": null,
       "frenchNote": "Non renseignée par la source",
@@ -116200,11 +116204,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -116227,12 +116231,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -116245,8 +116249,8 @@
     {
       "id": "riot-valorant-5bfd0498adda01cd",
       "slug": "riot-valorant-5bfd0498adda01cd",
-      "title": "VALORANT · Latin America — El Legado vs University War",
-      "summary": "Latin America : El Legado face à University War. Consultez le calendrier officiel pour les changements de programme.",
+      "title": "VALORANT · Latin America — University War vs El Legado",
+      "summary": "Latin America : University War face à El Legado. Consultez le calendrier officiel pour les changements de programme.",
       "category": "esport",
       "subcategory": "VALORANT",
       "date": "2026-12-05",
@@ -116254,8 +116258,8 @@
       "end": null,
       "sourceTimezone": "UTC",
       "participants": [
-        "El Legado",
-        "University War"
+        "University War",
+        "El Legado"
       ],
       "frenchPresence": null,
       "frenchNote": "Non renseignée par la source",
@@ -116266,11 +116270,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -116293,12 +116297,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -116329,11 +116333,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -116356,12 +116360,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -116392,11 +116396,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -116419,12 +116423,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -116455,11 +116459,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -116482,12 +116486,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -116694,13 +116698,13 @@
     {
       "id": "eurovision-sport-4a780efddb4e86bf",
       "slug": "eurovision-sport-4a780efddb4e86bf",
-      "title": "Beijing | Séries jour 5",
+      "title": "Beijing | Heats Day 5",
       "summary": "Aquatics : rendez-vous annoncé par Eurovision Sport. Consultez le programme et les conditions de diffusion sur la page officielle.",
       "category": "sport",
       "subcategory": "Aquatics",
       "date": "2026-12-05",
-      "start": "2026-12-05T02:00:20.000Z",
-      "end": "2026-12-05T05:30:20.000Z",
+      "start": "2026-12-05T01:52:20.000Z",
+      "end": "2026-12-05T05:40:20.000Z",
       "sourceTimezone": "UTC",
       "participants": [],
       "frenchPresence": null,
@@ -116726,11 +116730,11 @@
           "label": "Eurovision Sport · programme officiel",
           "url": "https://eurovisionsport.com/en/home",
           "sourceId": "eurovision-sport",
-          "collectedAt": "2026-12-04T01:07:30.481Z"
+          "collectedAt": "2026-12-04T13:53:37.707Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:30.481Z",
+      "lastVerified": "2026-12-04T13:53:37.707Z",
       "confirmation": "Diffusion programmée par le diffuseur",
       "schedule": [],
       "notes": [
@@ -116753,13 +116757,13 @@
     {
       "id": "eurovision-sport-daede8d4e7bc5808",
       "slug": "eurovision-sport-daede8d4e7bc5808",
-      "title": "[Audio IA] Beijing | Séries jour 5",
+      "title": "[AI audio] Beijing | Heats Day 5",
       "summary": "Aquatics : rendez-vous annoncé par Eurovision Sport. Consultez le programme et les conditions de diffusion sur la page officielle.",
       "category": "sport",
       "subcategory": "Aquatics",
       "date": "2026-12-05",
-      "start": "2026-12-05T02:03:20.000Z",
-      "end": "2026-12-05T05:30:20.000Z",
+      "start": "2026-12-05T01:55:20.000Z",
+      "end": "2026-12-05T05:40:20.000Z",
       "sourceTimezone": "UTC",
       "participants": [],
       "frenchPresence": null,
@@ -116785,11 +116789,11 @@
           "label": "Eurovision Sport · programme officiel",
           "url": "https://eurovisionsport.com/en/home",
           "sourceId": "eurovision-sport",
-          "collectedAt": "2026-12-04T01:07:30.481Z"
+          "collectedAt": "2026-12-04T13:53:37.707Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:30.481Z",
+      "lastVerified": "2026-12-04T13:53:37.707Z",
       "confirmation": "Diffusion programmée par le diffuseur",
       "schedule": [],
       "notes": [
@@ -116820,7 +116824,9 @@
       "start": "2026-12-06T04:00:00.000Z",
       "end": null,
       "sourceTimezone": "UTC",
-      "participants": [],
+      "participants": [
+        "DetonatioN FocusMe"
+      ],
       "frenchPresence": null,
       "frenchNote": "Non renseignée par la source",
       "organizer": "Riot Games",
@@ -116830,11 +116836,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -116857,12 +116863,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -116883,7 +116889,9 @@
       "start": "2026-12-06T07:00:00.000Z",
       "end": null,
       "sourceTimezone": "UTC",
-      "participants": [],
+      "participants": [
+        "FENNEL"
+      ],
       "frenchPresence": null,
       "frenchNote": "Non renseignée par la source",
       "organizer": "Riot Games",
@@ -116893,11 +116901,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -116920,12 +116928,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -116946,7 +116954,9 @@
       "start": "2026-12-06T08:00:00.000Z",
       "end": null,
       "sourceTimezone": "UTC",
-      "participants": [],
+      "participants": [
+        "Nongshim RedForce"
+      ],
       "frenchPresence": null,
       "frenchNote": "Non renseignée par la source",
       "organizer": "Riot Games",
@@ -116956,11 +116966,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -116983,12 +116993,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -117019,11 +117029,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -117046,12 +117056,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -117084,11 +117094,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -117111,12 +117121,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -117150,11 +117160,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -117177,12 +117187,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -117215,11 +117225,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -117242,12 +117252,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -117278,11 +117288,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -117305,12 +117315,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -117341,11 +117351,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -117368,12 +117378,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -117404,11 +117414,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -117431,12 +117441,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -117467,11 +117477,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -117494,12 +117504,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -117530,11 +117540,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -117557,12 +117567,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -117593,11 +117603,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -117620,12 +117630,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -117656,11 +117666,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -117683,12 +117693,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -117719,11 +117729,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -117746,12 +117756,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -117782,11 +117792,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -117809,12 +117819,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -117845,11 +117855,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -117872,12 +117882,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -117908,11 +117918,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -117935,12 +117945,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -117971,11 +117981,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -117998,12 +118008,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -118034,11 +118044,11 @@
           "label": "Riot Games · programme officiel",
           "url": "https://valorantesports.com/en-US/matches",
           "sourceId": "riot-valorant-schedule",
-          "collectedAt": "2026-12-04T01:07:56.532Z"
+          "collectedAt": "2026-12-04T13:54:01.402Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:56.532Z",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
       "confirmation": "Horaire officiel · diffusion à confirmer",
       "schedule": [],
       "notes": [
@@ -118061,12 +118071,12 @@
         "schedule": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.startTime",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "participants": {
           "url": "https://valorantesports.com/en-US/matches",
           "field": "EventMatch.matchTeams",
-          "observedAt": "2026-12-04T01:07:56.532Z"
+          "observedAt": "2026-12-04T13:54:01.402Z"
         },
         "broadcast": null
       },
@@ -118111,11 +118121,11 @@
           "label": "ARTE Concert · programme officiel",
           "url": "https://www.arte.tv/fr/arte-concert/agenda/",
           "sourceId": "arte-concert-live",
-          "collectedAt": "2026-12-04T01:07:57.858Z"
+          "collectedAt": "2026-12-04T13:54:03.719Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:07:57.858Z",
+      "lastVerified": "2026-12-04T13:54:03.719Z",
       "confirmation": "Concert annoncé en direct par ARTE",
       "schedule": [],
       "notes": [
@@ -118141,20 +118151,23 @@
         "schedule": {
           "url": "https://www.arte.tv/fr/arte-concert/agenda/",
           "field": "availability.upcomingDate",
-          "observedAt": "2026-12-04T01:07:57.858Z"
+          "observedAt": "2026-12-04T13:54:03.719Z"
         },
         "broadcast": {
           "url": "https://www.arte.tv/fr/arte-concert/agenda/",
           "field": "availability.type",
           "value": "LIVESTREAM_WEB",
-          "observedAt": "2026-12-04T01:07:57.858Z"
+          "observedAt": "2026-12-04T13:54:03.719Z"
         }
       },
       "corroboration": {
         "publisherCount": 1,
         "pageCount": 1,
         "independent": false
-      }
+      },
+      "collectionAliases": [
+        "arte-concert-live-904c3b4642917572"
+      ]
     },
     {
       "id": "spacex-launches-c806df0fe7f482c2",
@@ -118191,29 +118204,29 @@
           "label": "SpaceX · programme officiel",
           "url": "https://content.spacex.com/api/spacex-website/launches-page-tiles/upcoming",
           "sourceId": "spacex-upcoming",
-          "collectedAt": "2026-12-04T01:08:02.529Z"
+          "collectedAt": "2026-12-04T13:54:06.844Z"
         },
         {
           "sourceId": "spacex-timings",
           "label": "SpaceX · fenêtre horaire officielle",
           "url": "https://content.spacex.com/cms-assets/future_missions.json",
-          "collectedAt": "2026-12-04T01:08:02.529Z"
+          "collectedAt": "2026-12-04T13:54:06.844Z"
         },
         {
           "sourceId": "spacex-mission-nrol53",
           "label": "SpaceX · annonce et webcast de cette mission",
           "url": "https://www.spacex.com/launches/nrol53",
-          "collectedAt": "2026-12-04T01:08:02.529Z"
+          "collectedAt": "2026-12-04T13:54:06.844Z"
         },
         {
           "sourceId": "space-devs-upcoming",
           "label": "The Space Devs · calendrier des lancements",
           "url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=15&mode=detailed",
-          "collectedAt": "2026-12-04T01:08:02.529Z"
+          "collectedAt": "2026-12-04T13:54:06.844Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:08:02.529Z",
+      "lastVerified": "2026-12-04T13:54:06.844Z",
       "confirmation": "Horaire SpaceX · divergence avec The Space Devs",
       "schedule": [],
       "notes": [
@@ -118245,19 +118258,19 @@
         "schedule": {
           "url": "https://content.spacex.com/cms-assets/future_missions.json",
           "field": "PrimaryLaunchWindow.Open.Seconds",
-          "observedAt": "2026-12-04T01:08:02.529Z"
+          "observedAt": "2026-12-04T13:54:06.844Z"
         },
         "broadcast": {
           "url": "https://content.spacex.com/api/spacex-website/missions/nrol53",
           "field": "webcasts",
-          "observedAt": "2026-12-04T01:08:02.529Z"
+          "observedAt": "2026-12-04T13:54:06.844Z"
         },
         "secondarySchedule": {
           "url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=15&mode=detailed",
           "launchId": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
           "start": "2026-12-10T14:01:00.000Z",
           "agreement": false,
-          "observedAt": "2026-12-04T01:08:02.529Z"
+          "observedAt": "2026-12-04T13:54:06.844Z"
         }
       },
       "corroboration": {
@@ -118690,11 +118703,11 @@
           "label": "start.gg · page du tournoi",
           "url": "https://www.start.gg/tournament/salt-street-fighter-6-x-tekken-8",
           "sourceId": "startgg",
-          "collectedAt": "2026-12-04T01:11:01.187Z"
+          "collectedAt": "2026-12-04T13:56:39.995Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:11:01.187Z",
+      "lastVerified": "2026-12-04T13:56:39.995Z",
       "confirmation": "Tournoi daté dans le calendrier start.gg",
       "schedule": [
         {
@@ -119517,11 +119530,11 @@
           "label": "PandaScore · calendrier des matchs",
           "url": "https://pandascore.co/",
           "sourceId": "pandascore",
-          "collectedAt": "2026-12-04T01:11:02.256Z"
+          "collectedAt": "2026-12-04T13:56:41.215Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:11:02.256Z",
+      "lastVerified": "2026-12-04T13:56:41.215Z",
       "confirmation": "Match daté dans le calendrier PandaScore",
       "schedule": [],
       "notes": [
@@ -119580,11 +119593,11 @@
           "label": "PandaScore · calendrier des matchs",
           "url": "https://pandascore.co/",
           "sourceId": "pandascore",
-          "collectedAt": "2026-12-04T01:11:02.256Z"
+          "collectedAt": "2026-12-04T13:56:41.215Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:11:02.256Z",
+      "lastVerified": "2026-12-04T13:56:41.215Z",
       "confirmation": "Match daté dans le calendrier PandaScore",
       "schedule": [],
       "notes": [
@@ -119643,11 +119656,11 @@
           "label": "PandaScore · calendrier des matchs",
           "url": "https://pandascore.co/",
           "sourceId": "pandascore",
-          "collectedAt": "2026-12-04T01:11:02.256Z"
+          "collectedAt": "2026-12-04T13:56:41.215Z"
         }
       ],
       "status": "À venir",
-      "lastVerified": "2026-12-04T01:11:02.256Z",
+      "lastVerified": "2026-12-04T13:56:41.215Z",
       "confirmation": "Match daté dans le calendrier PandaScore",
       "schedule": [],
       "notes": [
@@ -119658,6 +119671,1591 @@
       "major": false,
       "featured": false,
       "art": "JEU",
+      "commercial": {
+        "affiliateUrl": null,
+        "sponsor": null,
+        "sponsored": false
+      },
+      "vpnContext": null,
+      "postponement": null,
+      "cancellation": null,
+      "programType": "livestream"
+    },
+    {
+      "id": "eurovision-sport-a0eeeca7225d8b5f",
+      "slug": "eurovision-sport-a0eeeca7225d8b5f",
+      "title": "Beijing | Finals Day 5",
+      "summary": "Aquatics : rendez-vous annoncé par Eurovision Sport. Consultez le programme et les conditions de diffusion sur la page officielle.",
+      "category": "sport",
+      "subcategory": "Aquatics",
+      "date": "2026-12-05",
+      "start": "2026-12-05T10:52:00.000Z",
+      "end": "2026-12-05T13:30:20.000Z",
+      "sourceTimezone": "UTC",
+      "participants": [],
+      "frenchPresence": null,
+      "frenchNote": "Non renseignée par la source",
+      "organizer": "Eurovision Sport",
+      "broadcastOptions": [
+        {
+          "platform": "Eurovision Sport",
+          "label": "Eurovision Sport",
+          "url": "https://eurovisionsport.com/en/mediacard/aquatics/EVS_261205_20261201AQUABeijing_15_event",
+          "access": "free",
+          "accountRequired": null,
+          "language": "À vérifier",
+          "countries": [],
+          "territoryNote": "Disponibilité géographique à vérifier auprès du diffuseur",
+          "confirmed": true,
+          "restrictions": "Programme annoncé ; accès et restrictions du diffuseur applicables.",
+          "linkKind": "information"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Eurovision Sport · programme officiel",
+          "url": "https://eurovisionsport.com/en/home",
+          "sourceId": "eurovision-sport",
+          "collectedAt": "2026-12-04T13:53:37.707Z"
+        }
+      ],
+      "status": "À venir",
+      "lastVerified": "2026-12-04T13:53:37.707Z",
+      "confirmation": "Diffusion programmée par le diffuseur",
+      "schedule": [],
+      "notes": [
+        "Horaire de diffusion annoncé, susceptible d’être modifié. Le flux actif n’est pas surveillé."
+      ],
+      "popularity": null,
+      "discovery": true,
+      "major": false,
+      "featured": false,
+      "art": "SPORT",
+      "commercial": {
+        "affiliateUrl": null,
+        "sponsor": null,
+        "sponsored": false
+      },
+      "vpnContext": null,
+      "postponement": null,
+      "cancellation": null
+    },
+    {
+      "id": "eurovision-sport-950c3738e3473795",
+      "slug": "eurovision-sport-950c3738e3473795",
+      "title": "Beijing | Heats Day 6",
+      "summary": "Aquatics : rendez-vous annoncé par Eurovision Sport. Consultez le programme et les conditions de diffusion sur la page officielle.",
+      "category": "sport",
+      "subcategory": "Aquatics",
+      "date": "2026-12-06",
+      "start": "2026-12-06T02:00:20.000Z",
+      "end": "2026-12-06T05:30:20.000Z",
+      "sourceTimezone": "UTC",
+      "participants": [],
+      "frenchPresence": null,
+      "frenchNote": "Non renseignée par la source",
+      "organizer": "Eurovision Sport",
+      "broadcastOptions": [
+        {
+          "platform": "Eurovision Sport",
+          "label": "Eurovision Sport",
+          "url": "https://eurovisionsport.com/en/mediacard/aquatics/EVS_261206_20261201AQUABeijing_16_event",
+          "access": "free",
+          "accountRequired": null,
+          "language": "À vérifier",
+          "countries": [],
+          "territoryNote": "Disponibilité géographique à vérifier auprès du diffuseur",
+          "confirmed": true,
+          "restrictions": "Programme annoncé ; accès et restrictions du diffuseur applicables.",
+          "linkKind": "information"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Eurovision Sport · programme officiel",
+          "url": "https://eurovisionsport.com/en/home",
+          "sourceId": "eurovision-sport",
+          "collectedAt": "2026-12-04T13:53:37.707Z"
+        }
+      ],
+      "status": "À venir",
+      "lastVerified": "2026-12-04T13:53:37.707Z",
+      "confirmation": "Diffusion programmée par le diffuseur",
+      "schedule": [],
+      "notes": [
+        "Horaire de diffusion annoncé, susceptible d’être modifié. Le flux actif n’est pas surveillé."
+      ],
+      "popularity": null,
+      "discovery": true,
+      "major": false,
+      "featured": false,
+      "art": "SPORT",
+      "commercial": {
+        "affiliateUrl": null,
+        "sponsor": null,
+        "sponsored": false
+      },
+      "vpnContext": null,
+      "postponement": null,
+      "cancellation": null
+    },
+    {
+      "id": "riot-valorant-60f9f37275de84ac",
+      "slug": "riot-valorant-60f9f37275de84ac",
+      "title": "VALORANT · Japan — Knockouts",
+      "summary": "Japan : affiche encore à confirmer. Consultez le calendrier officiel pour les changements de programme.",
+      "category": "esport",
+      "subcategory": "VALORANT",
+      "date": "2026-12-11",
+      "start": "2026-12-11T05:00:00.000Z",
+      "end": null,
+      "sourceTimezone": "UTC",
+      "participants": [],
+      "frenchPresence": null,
+      "frenchNote": "Non renseignée par la source",
+      "organizer": "Riot Games",
+      "broadcastOptions": [],
+      "sources": [
+        {
+          "label": "Riot Games · programme officiel",
+          "url": "https://valorantesports.com/en-US/matches",
+          "sourceId": "riot-valorant-schedule",
+          "collectedAt": "2026-12-04T13:54:01.402Z"
+        }
+      ],
+      "status": "À venir",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
+      "confirmation": "Horaire officiel · diffusion à confirmer",
+      "schedule": [],
+      "notes": [
+        "Le calendrier confirme le match et son heure ; le guide de l’édition confirme le diffuseur. Les deux preuves proviennent de Riot et ne sont pas deux sources indépendantes."
+      ],
+      "popularity": null,
+      "discovery": true,
+      "major": false,
+      "featured": false,
+      "art": "JEU",
+      "commercial": {
+        "affiliateUrl": null,
+        "sponsor": null,
+        "sponsored": false
+      },
+      "vpnContext": null,
+      "postponement": null,
+      "cancellation": null,
+      "evidence": {
+        "schedule": {
+          "url": "https://valorantesports.com/en-US/matches",
+          "field": "EventMatch.startTime",
+          "observedAt": "2026-12-04T13:54:01.402Z"
+        },
+        "participants": {
+          "url": "https://valorantesports.com/en-US/matches",
+          "field": "EventMatch.matchTeams",
+          "observedAt": "2026-12-04T13:54:01.402Z"
+        },
+        "broadcast": null
+      },
+      "corroboration": {
+        "publisherCount": 1,
+        "pageCount": 1,
+        "independent": false
+      }
+    },
+    {
+      "id": "riot-valorant-3c7a6e1dba57fe08",
+      "slug": "riot-valorant-3c7a6e1dba57fe08",
+      "title": "VALORANT · All SEA — Knockouts",
+      "summary": "All SEA : affiche encore à confirmer. Consultez le calendrier officiel pour les changements de programme.",
+      "category": "esport",
+      "subcategory": "VALORANT",
+      "date": "2026-12-11",
+      "start": "2026-12-11T08:00:00.000Z",
+      "end": null,
+      "sourceTimezone": "UTC",
+      "participants": [],
+      "frenchPresence": null,
+      "frenchNote": "Non renseignée par la source",
+      "organizer": "Riot Games",
+      "broadcastOptions": [],
+      "sources": [
+        {
+          "label": "Riot Games · programme officiel",
+          "url": "https://valorantesports.com/en-US/matches",
+          "sourceId": "riot-valorant-schedule",
+          "collectedAt": "2026-12-04T13:54:01.402Z"
+        }
+      ],
+      "status": "À venir",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
+      "confirmation": "Horaire officiel · diffusion à confirmer",
+      "schedule": [],
+      "notes": [
+        "Le calendrier confirme le match et son heure ; le guide de l’édition confirme le diffuseur. Les deux preuves proviennent de Riot et ne sont pas deux sources indépendantes."
+      ],
+      "popularity": null,
+      "discovery": true,
+      "major": false,
+      "featured": false,
+      "art": "JEU",
+      "commercial": {
+        "affiliateUrl": null,
+        "sponsor": null,
+        "sponsored": false
+      },
+      "vpnContext": null,
+      "postponement": null,
+      "cancellation": null,
+      "evidence": {
+        "schedule": {
+          "url": "https://valorantesports.com/en-US/matches",
+          "field": "EventMatch.startTime",
+          "observedAt": "2026-12-04T13:54:01.402Z"
+        },
+        "participants": {
+          "url": "https://valorantesports.com/en-US/matches",
+          "field": "EventMatch.matchTeams",
+          "observedAt": "2026-12-04T13:54:01.402Z"
+        },
+        "broadcast": null
+      },
+      "corroboration": {
+        "publisherCount": 1,
+        "pageCount": 1,
+        "independent": false
+      }
+    },
+    {
+      "id": "riot-valorant-8c7fb62821c073b9",
+      "slug": "riot-valorant-8c7fb62821c073b9",
+      "title": "VALORANT · Japan — Knockouts",
+      "summary": "Japan : affiche encore à confirmer. Consultez le calendrier officiel pour les changements de programme.",
+      "category": "esport",
+      "subcategory": "VALORANT",
+      "date": "2026-12-11",
+      "start": "2026-12-11T09:00:00.000Z",
+      "end": null,
+      "sourceTimezone": "UTC",
+      "participants": [],
+      "frenchPresence": null,
+      "frenchNote": "Non renseignée par la source",
+      "organizer": "Riot Games",
+      "broadcastOptions": [],
+      "sources": [
+        {
+          "label": "Riot Games · programme officiel",
+          "url": "https://valorantesports.com/en-US/matches",
+          "sourceId": "riot-valorant-schedule",
+          "collectedAt": "2026-12-04T13:54:01.402Z"
+        }
+      ],
+      "status": "À venir",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
+      "confirmation": "Horaire officiel · diffusion à confirmer",
+      "schedule": [],
+      "notes": [
+        "Le calendrier confirme le match et son heure ; le guide de l’édition confirme le diffuseur. Les deux preuves proviennent de Riot et ne sont pas deux sources indépendantes."
+      ],
+      "popularity": null,
+      "discovery": true,
+      "major": false,
+      "featured": false,
+      "art": "JEU",
+      "commercial": {
+        "affiliateUrl": null,
+        "sponsor": null,
+        "sponsored": false
+      },
+      "vpnContext": null,
+      "postponement": null,
+      "cancellation": null,
+      "evidence": {
+        "schedule": {
+          "url": "https://valorantesports.com/en-US/matches",
+          "field": "EventMatch.startTime",
+          "observedAt": "2026-12-04T13:54:01.402Z"
+        },
+        "participants": {
+          "url": "https://valorantesports.com/en-US/matches",
+          "field": "EventMatch.matchTeams",
+          "observedAt": "2026-12-04T13:54:01.402Z"
+        },
+        "broadcast": null
+      },
+      "corroboration": {
+        "publisherCount": 1,
+        "pageCount": 1,
+        "independent": false
+      }
+    },
+    {
+      "id": "riot-valorant-448040836e910927",
+      "slug": "riot-valorant-448040836e910927",
+      "title": "VALORANT · All SEA — Knockouts",
+      "summary": "All SEA : affiche encore à confirmer. Consultez le calendrier officiel pour les changements de programme.",
+      "category": "esport",
+      "subcategory": "VALORANT",
+      "date": "2026-12-11",
+      "start": "2026-12-11T10:00:00.000Z",
+      "end": null,
+      "sourceTimezone": "UTC",
+      "participants": [],
+      "frenchPresence": null,
+      "frenchNote": "Non renseignée par la source",
+      "organizer": "Riot Games",
+      "broadcastOptions": [],
+      "sources": [
+        {
+          "label": "Riot Games · programme officiel",
+          "url": "https://valorantesports.com/en-US/matches",
+          "sourceId": "riot-valorant-schedule",
+          "collectedAt": "2026-12-04T13:54:01.402Z"
+        }
+      ],
+      "status": "À venir",
+      "lastVerified": "2026-12-04T13:54:01.402Z",
+      "confirmation": "Horaire officiel · diffusion à confirmer",
+      "schedule": [],
+      "notes": [
+        "Le calendrier confirme le match et son heure ; le guide de l’édition confirme le diffuseur. Les deux preuves proviennent de Riot et ne sont pas deux sources indépendantes."
+      ],
+      "popularity": null,
+      "discovery": true,
+      "major": false,
+      "featured": false,
+      "art": "JEU",
+      "commercial": {
+        "affiliateUrl": null,
+        "sponsor": null,
+        "sponsored": false
+      },
+      "vpnContext": null,
+      "postponement": null,
+      "cancellation": null,
+      "evidence": {
+        "schedule": {
+          "url": "https://valorantesports.com/en-US/matches",
+          "field": "EventMatch.startTime",
+          "observedAt": "2026-12-04T13:54:01.402Z"
+        },
+        "participants": {
+          "url": "https://valorantesports.com/en-US/matches",
+          "field": "EventMatch.matchTeams",
+          "observedAt": "2026-12-04T13:54:01.402Z"
+        },
+        "broadcast": null
+      },
+      "corroboration": {
+        "publisherCount": 1,
+        "pageCount": 1,
+        "independent": false
+      }
+    },
+    {
+      "id": "redbull-live-4a750627791e82e2",
+      "slug": "redbull-live-4a750627791e82e2",
+      "title": "Red Bull Home Ground World Final 2026 — Red Bull Home Ground World Final livestream",
+      "summary": "Red Bull Home Ground World Final 2026 : Red Bull Home Ground World Final livestream. Horaire annoncé par Red Bull TV ; consultez le diffuseur pour la disponibilité dans votre pays.",
+      "category": "sport",
+      "subcategory": "Sport et découvertes",
+      "date": "2026-12-14",
+      "start": "2026-12-13T23:30:00.000Z",
+      "end": null,
+      "sourceTimezone": "UTC",
+      "participants": [],
+      "frenchPresence": null,
+      "frenchNote": "Non renseignée par la source",
+      "organizer": "Red Bull TV",
+      "broadcastOptions": [
+        {
+          "platform": "Red Bull TV",
+          "label": "Red Bull TV · diffusion annoncée",
+          "url": "https://www.redbull.tv/en_INT/page/rrn:content:live-videos:f60e1d9c-8757-493d-b1b4-64342e47e286/red-bull-home-ground-2026",
+          "access": "unknown",
+          "accountRequired": null,
+          "language": "À vérifier",
+          "countries": [],
+          "territoryNote": "Restrictions territoriales non renseignées par cette page ; disponibilité en France à vérifier",
+          "confirmed": true,
+          "restrictions": "Le programme officiel annonce un direct. L’accès gratuit et la disponibilité territoriale ne sont pas déduits de cette annonce.",
+          "linkKind": "stream"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Red Bull TV · programme officiel",
+          "url": "https://www.redbull.com/int-en/events/red-bull-home-ground",
+          "sourceId": "redbull-live-c375be115851",
+          "collectedAt": "2026-12-04T13:54:02.357Z"
+        }
+      ],
+      "status": "À venir",
+      "lastVerified": "2026-12-04T13:54:02.357Z",
+      "confirmation": "Diffusion programmée par le diffuseur",
+      "schedule": [],
+      "notes": [
+        "Heure issue du champ liveStreams.startDate ; aucune fin de diffusion inventée.",
+        "Une annonce de diffusion ne confirme pas un flux actuellement actif."
+      ],
+      "popularity": null,
+      "discovery": true,
+      "major": false,
+      "featured": false,
+      "art": "SPORT",
+      "commercial": {
+        "affiliateUrl": null,
+        "sponsor": null,
+        "sponsored": false
+      },
+      "vpnContext": null,
+      "postponement": null,
+      "cancellation": null,
+      "evidence": {
+        "schedule": {
+          "url": "https://www.redbull.com/int-en/events/red-bull-home-ground",
+          "field": "liveStreams.startDate",
+          "observedAt": "2026-12-04T13:54:02.357Z"
+        },
+        "broadcast": {
+          "url": "https://www.redbull.com/int-en/events/red-bull-home-ground",
+          "field": "liveStreams.reference.externalUrl",
+          "observedAt": "2026-12-04T13:54:02.357Z"
+        }
+      },
+      "corroboration": {
+        "publisherCount": 1,
+        "pageCount": 1,
+        "independent": false
+      }
+    },
+    {
+      "id": "cern-webcast-0a4cf8c94d358461",
+      "slug": "cern-webcast-0a4cf8c94d358461",
+      "title": "CERN · A journey over the 35 years of the Crystal Clear Collaboration",
+      "summary": "Conférence scientifique publique du CERN avec Etiennette Auffray Hillemanns. Diffusion annoncée dans le programme officiel.",
+      "category": "autres",
+      "subcategory": "Sciences et conférences",
+      "date": "2026-12-11",
+      "start": "2026-12-11T10:00:00.000Z",
+      "end": "2026-12-11T11:00:00.000Z",
+      "sourceTimezone": "Europe/Zurich",
+      "participants": [
+        "Etiennette Auffray Hillemanns"
+      ],
+      "frenchPresence": null,
+      "frenchNote": "Non renseignée par la source",
+      "organizer": "CERN",
+      "broadcastOptions": [
+        {
+          "platform": "CERN Webcast",
+          "label": "CERN · webcast public",
+          "url": "https://live.cern/event/i1758642",
+          "access": "free",
+          "accountRequired": false,
+          "language": "À vérifier",
+          "countries": [],
+          "territoryNote": "Accès public indiqué par le CERN ; disponibilité technique selon le diffuseur",
+          "confirmed": true,
+          "restrictions": "Événement marqué sans restriction par le service officiel. Aucun flux actif déduit du programme.",
+          "linkKind": "stream"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CERN · programme officiel",
+          "url": "https://live.cern/api/private/v1/webcasts/?type=upcoming",
+          "sourceId": "cern-webcast",
+          "collectedAt": "2026-12-04T13:54:03.719Z"
+        },
+        {
+          "label": "CERN Indico · annonce de la conférence",
+          "url": "https://indico.cern.ch/event/1758642/",
+          "sourceId": "cern-indico-1758642",
+          "collectedAt": "2026-12-04T13:54:03.719Z"
+        }
+      ],
+      "status": "À venir",
+      "lastVerified": "2026-12-04T13:54:03.719Z",
+      "confirmation": "Horaire recoupé : CERN Webcast et CERN Indico",
+      "schedule": [],
+      "notes": [
+        "L’accès public est explicitement indiqué dans le programme CERN. La langue n’est pas déduite du titre.",
+        "Le programme de diffusion et l’annonce Indico concordent ; les deux pages appartiennent au CERN."
+      ],
+      "popularity": null,
+      "discovery": true,
+      "major": false,
+      "featured": false,
+      "art": "SPORT",
+      "commercial": {
+        "affiliateUrl": null,
+        "sponsor": null,
+        "sponsored": false
+      },
+      "vpnContext": null,
+      "postponement": null,
+      "cancellation": null,
+      "evidence": {
+        "schedule": {
+          "url": "https://live.cern/api/private/v1/webcasts/?type=upcoming",
+          "field": "startDate",
+          "observedAt": "2026-12-04T13:54:03.719Z"
+        },
+        "access": {
+          "url": "https://live.cern/api/private/v1/webcasts/?type=upcoming",
+          "field": "restricted",
+          "value": false,
+          "observedAt": "2026-12-04T13:54:03.719Z"
+        },
+        "announcement": {
+          "url": "https://indico.cern.ch/event/1758642/",
+          "start": "2026-12-11T10:00:00.000Z",
+          "observedAt": "2026-12-04T13:54:03.719Z"
+        }
+      },
+      "corroboration": {
+        "publisherCount": 1,
+        "pageCount": 2,
+        "independent": false
+      }
+    },
+    {
+      "id": "sg-963538",
+      "slug": "sg-963538",
+      "title": "Makis Tournament #2",
+      "summary": "Tournoi annoncé sur start.gg à Torcy. Les chaînes listées sont celles déclarées par l’organisateur sur sa page de tournoi ; l’horaire peut évoluer.",
+      "category": "esport",
+      "subcategory": "TEKKEN 8",
+      "date": "2026-12-12",
+      "start": "2026-12-12T08:00:00.000Z",
+      "end": "2026-12-12T22:00:00.000Z",
+      "sourceTimezone": "UTC",
+      "participants": [],
+      "frenchPresence": true,
+      "frenchNote": "Tournoi organisé en France",
+      "organizer": "start.gg",
+      "broadcastOptions": [
+        {
+          "platform": "Twitch",
+          "label": "Twitch · mke_makisevents",
+          "url": "https://www.twitch.tv/mke_makisevents",
+          "access": "free",
+          "accountRequired": false,
+          "language": "À vérifier",
+          "countries": [],
+          "territoryNote": "Chaîne déclarée par l’organisateur du tournoi sur start.gg",
+          "confirmed": true,
+          "restrictions": "Diffusion annoncée par l’organisateur ; le flux actif n’est pas surveillé.",
+          "linkKind": "channel"
+        }
+      ],
+      "sources": [
+        {
+          "label": "start.gg · page du tournoi",
+          "url": "https://www.start.gg/tournament/makis-tournament-2",
+          "sourceId": "startgg",
+          "collectedAt": "2026-12-04T13:56:39.995Z"
+        }
+      ],
+      "status": "À venir",
+      "lastVerified": "2026-12-04T13:56:39.995Z",
+      "confirmation": "Tournoi daté dans le calendrier start.gg",
+      "schedule": [
+        {
+          "label": "[TEKKEN 8] Makis Tournament #2",
+          "start": "2026-12-12T09:00:00.000Z"
+        }
+      ],
+      "notes": [
+        "Horaires fournis par l’API start.gg en timestamp Unix. Les brackets et participants ne sont pas déduits.",
+        "Un tournoi sans chaîne déclarée reste « Diffuseur à confirmer »."
+      ],
+      "popularity": null,
+      "discovery": true,
+      "major": true,
+      "featured": false,
+      "art": "JEU",
+      "commercial": {
+        "affiliateUrl": null,
+        "sponsor": null,
+        "sponsored": false
+      },
+      "vpnContext": null,
+      "postponement": null,
+      "cancellation": null,
+      "programType": "livestream"
+    },
+    {
+      "id": "sg-957421",
+      "slug": "sg-957421",
+      "title": "Ad Victoriam ! V",
+      "summary": "Tournoi annoncé sur start.gg à Reims. Les chaînes listées sont celles déclarées par l’organisateur sur sa page de tournoi ; l’horaire peut évoluer.",
+      "category": "esport",
+      "subcategory": "Super Smash Bros. Ultimate",
+      "date": "2026-12-12",
+      "start": "2026-12-12T09:00:00.000Z",
+      "end": "2026-12-12T18:00:00.000Z",
+      "sourceTimezone": "UTC",
+      "participants": [],
+      "frenchPresence": true,
+      "frenchNote": "Tournoi organisé en France",
+      "organizer": "start.gg",
+      "broadcastOptions": [
+        {
+          "platform": "Twitch",
+          "label": "Twitch · thebattlegroundofficial",
+          "url": "https://www.twitch.tv/thebattlegroundofficial",
+          "access": "free",
+          "accountRequired": false,
+          "language": "À vérifier",
+          "countries": [],
+          "territoryNote": "Chaîne déclarée par l’organisateur du tournoi sur start.gg",
+          "confirmed": true,
+          "restrictions": "Diffusion annoncée par l’organisateur ; le flux actif n’est pas surveillé.",
+          "linkKind": "channel"
+        },
+        {
+          "platform": "Twitch",
+          "label": "Twitch · sillylao",
+          "url": "https://www.twitch.tv/sillylao",
+          "access": "free",
+          "accountRequired": false,
+          "language": "À vérifier",
+          "countries": [],
+          "territoryNote": "Chaîne déclarée par l’organisateur du tournoi sur start.gg",
+          "confirmed": true,
+          "restrictions": "Diffusion annoncée par l’organisateur ; le flux actif n’est pas surveillé.",
+          "linkKind": "channel"
+        }
+      ],
+      "sources": [
+        {
+          "label": "start.gg · page du tournoi",
+          "url": "https://www.start.gg/tournament/ad-victoriam-v",
+          "sourceId": "startgg",
+          "collectedAt": "2026-12-04T13:56:39.995Z"
+        }
+      ],
+      "status": "À venir",
+      "lastVerified": "2026-12-04T13:56:39.995Z",
+      "confirmation": "Tournoi daté dans le calendrier start.gg",
+      "schedule": [
+        {
+          "label": "File d'attente",
+          "start": "2026-12-12T09:00:00.000Z"
+        },
+        {
+          "label": "Ultimate Singles",
+          "start": "2026-12-12T10:00:00.000Z"
+        },
+        {
+          "label": "Via Redemptionis (Ladder)",
+          "start": "2026-12-12T11:00:00.000Z"
+        }
+      ],
+      "notes": [
+        "Horaires fournis par l’API start.gg en timestamp Unix. Les brackets et participants ne sont pas déduits.",
+        "Un tournoi sans chaîne déclarée reste « Diffuseur à confirmer »."
+      ],
+      "popularity": null,
+      "discovery": true,
+      "major": true,
+      "featured": false,
+      "art": "JEU",
+      "commercial": {
+        "affiliateUrl": null,
+        "sponsor": null,
+        "sponsored": false
+      },
+      "vpnContext": null,
+      "postponement": null,
+      "cancellation": null,
+      "programType": "livestream"
+    },
+    {
+      "id": "ps-1834877",
+      "slug": "ps-1834877",
+      "title": "TOR vs GMP",
+      "summary": "Match [object Object] programmé selon le calendrier PandaScore (Kickoff Classic 2027). Les streams listés sont ceux référencés pour ce match ; l’horaire peut évoluer.",
+      "category": "esport",
+      "subcategory": "[object Object]",
+      "date": "2026-12-04",
+      "start": "2026-12-04T20:30:00Z",
+      "end": null,
+      "sourceTimezone": "UTC",
+      "participants": [
+        "Toronto KOI",
+        "Gentle Pink"
+      ],
+      "frenchPresence": null,
+      "frenchNote": "Non renseignée par la source",
+      "organizer": "Kickoff Classic 2027",
+      "broadcastOptions": [
+        {
+          "platform": "YouTube",
+          "label": "YouTube · officiel",
+          "url": "https://www.youtube.com/@CODLeague/live",
+          "access": "free",
+          "accountRequired": null,
+          "language": "en",
+          "countries": [],
+          "territoryNote": "Diffusion officielle référencée par PandaScore",
+          "confirmed": true,
+          "restrictions": "Stream officiel du match déclaré dans le calendrier PandaScore.",
+          "linkKind": "channel"
+        }
+      ],
+      "sources": [
+        {
+          "label": "PandaScore · calendrier des matchs",
+          "url": "https://pandascore.co/",
+          "sourceId": "pandascore",
+          "collectedAt": "2026-12-04T13:56:41.215Z"
+        }
+      ],
+      "status": "À venir",
+      "lastVerified": "2026-12-04T13:56:41.215Z",
+      "confirmation": "Match daté dans le calendrier PandaScore",
+      "schedule": [],
+      "notes": [
+        "Horaire fourni en ISO par l’API PandaScore. Les matchs annulés ou terminés sont exclus ; les jeux déjà couverts par Liquipedia et Riot sont ignorés pour éviter les doublons."
+      ],
+      "popularity": null,
+      "discovery": true,
+      "major": false,
+      "featured": false,
+      "art": "JEU",
+      "commercial": {
+        "affiliateUrl": null,
+        "sponsor": null,
+        "sponsored": false
+      },
+      "vpnContext": null,
+      "postponement": null,
+      "cancellation": null,
+      "programType": "livestream"
+    },
+    {
+      "id": "ps-1834883",
+      "slug": "ps-1834883",
+      "title": "RIYF vs VAN",
+      "summary": "Match [object Object] programmé selon le calendrier PandaScore (Kickoff Classic 2027). Les streams listés sont ceux référencés pour ce match ; l’horaire peut évoluer.",
+      "category": "esport",
+      "subcategory": "[object Object]",
+      "date": "2026-12-04",
+      "start": "2026-12-04T22:00:00Z",
+      "end": null,
+      "sourceTimezone": "UTC",
+      "participants": [
+        "Riyadh Falcons",
+        "Vancouver Surge"
+      ],
+      "frenchPresence": null,
+      "frenchNote": "Non renseignée par la source",
+      "organizer": "Kickoff Classic 2027",
+      "broadcastOptions": [
+        {
+          "platform": "YouTube",
+          "label": "YouTube · officiel",
+          "url": "https://www.youtube.com/@CODLeague/live",
+          "access": "free",
+          "accountRequired": null,
+          "language": "en",
+          "countries": [],
+          "territoryNote": "Diffusion officielle référencée par PandaScore",
+          "confirmed": true,
+          "restrictions": "Stream officiel du match déclaré dans le calendrier PandaScore.",
+          "linkKind": "channel"
+        }
+      ],
+      "sources": [
+        {
+          "label": "PandaScore · calendrier des matchs",
+          "url": "https://pandascore.co/",
+          "sourceId": "pandascore",
+          "collectedAt": "2026-12-04T13:56:41.215Z"
+        }
+      ],
+      "status": "À venir",
+      "lastVerified": "2026-12-04T13:56:41.215Z",
+      "confirmation": "Match daté dans le calendrier PandaScore",
+      "schedule": [],
+      "notes": [
+        "Horaire fourni en ISO par l’API PandaScore. Les matchs annulés ou terminés sont exclus ; les jeux déjà couverts par Liquipedia et Riot sont ignorés pour éviter les doublons."
+      ],
+      "popularity": null,
+      "discovery": true,
+      "major": false,
+      "featured": false,
+      "art": "JEU",
+      "commercial": {
+        "affiliateUrl": null,
+        "sponsor": null,
+        "sponsored": false
+      },
+      "vpnContext": null,
+      "postponement": null,
+      "cancellation": null,
+      "programType": "livestream"
+    },
+    {
+      "id": "ps-1834882",
+      "slug": "ps-1834882",
+      "title": "TEX vs OMiT Brooklyn",
+      "summary": "Match [object Object] programmé selon le calendrier PandaScore (Kickoff Classic 2027). Les streams listés sont ceux référencés pour ce match ; l’horaire peut évoluer.",
+      "category": "esport",
+      "subcategory": "[object Object]",
+      "date": "2026-12-04",
+      "start": "2026-12-04T22:00:00Z",
+      "end": null,
+      "sourceTimezone": "UTC",
+      "participants": [
+        "OpTic Texas",
+        "OMiT Brooklyn"
+      ],
+      "frenchPresence": null,
+      "frenchNote": "Non renseignée par la source",
+      "organizer": "Kickoff Classic 2027",
+      "broadcastOptions": [
+        {
+          "platform": "YouTube",
+          "label": "YouTube · officiel",
+          "url": "https://www.youtube.com/@CODLeague/live",
+          "access": "free",
+          "accountRequired": null,
+          "language": "en",
+          "countries": [],
+          "territoryNote": "Diffusion officielle référencée par PandaScore",
+          "confirmed": true,
+          "restrictions": "Stream officiel du match déclaré dans le calendrier PandaScore.",
+          "linkKind": "channel"
+        }
+      ],
+      "sources": [
+        {
+          "label": "PandaScore · calendrier des matchs",
+          "url": "https://pandascore.co/",
+          "sourceId": "pandascore",
+          "collectedAt": "2026-12-04T13:56:41.215Z"
+        }
+      ],
+      "status": "À venir",
+      "lastVerified": "2026-12-04T13:56:41.215Z",
+      "confirmation": "Match daté dans le calendrier PandaScore",
+      "schedule": [],
+      "notes": [
+        "Horaire fourni en ISO par l’API PandaScore. Les matchs annulés ou terminés sont exclus ; les jeux déjà couverts par Liquipedia et Riot sont ignorés pour éviter les doublons."
+      ],
+      "popularity": null,
+      "discovery": true,
+      "major": false,
+      "featured": false,
+      "art": "JEU",
+      "commercial": {
+        "affiliateUrl": null,
+        "sponsor": null,
+        "sponsored": false
+      },
+      "vpnContext": null,
+      "postponement": null,
+      "cancellation": null,
+      "programType": "livestream"
+    },
+    {
+      "id": "ps-1834889",
+      "slug": "ps-1834889",
+      "title": "LAT vs CRR",
+      "summary": "Match [object Object] programmé selon le calendrier PandaScore (Kickoff Classic 2027). Les streams listés sont ceux référencés pour ce match ; l’horaire peut évoluer.",
+      "category": "esport",
+      "subcategory": "[object Object]",
+      "date": "2026-12-05",
+      "start": "2026-12-04T23:30:00Z",
+      "end": null,
+      "sourceTimezone": "UTC",
+      "participants": [
+        "Los Angeles Thieves",
+        "Carolina Royal Ravens"
+      ],
+      "frenchPresence": null,
+      "frenchNote": "Non renseignée par la source",
+      "organizer": "Kickoff Classic 2027",
+      "broadcastOptions": [
+        {
+          "platform": "YouTube",
+          "label": "YouTube · officiel",
+          "url": "https://www.youtube.com/@CODLeague/live",
+          "access": "free",
+          "accountRequired": null,
+          "language": "en",
+          "countries": [],
+          "territoryNote": "Diffusion officielle référencée par PandaScore",
+          "confirmed": true,
+          "restrictions": "Stream officiel du match déclaré dans le calendrier PandaScore.",
+          "linkKind": "channel"
+        }
+      ],
+      "sources": [
+        {
+          "label": "PandaScore · calendrier des matchs",
+          "url": "https://pandascore.co/",
+          "sourceId": "pandascore",
+          "collectedAt": "2026-12-04T13:56:41.215Z"
+        }
+      ],
+      "status": "À venir",
+      "lastVerified": "2026-12-04T13:56:41.215Z",
+      "confirmation": "Match daté dans le calendrier PandaScore",
+      "schedule": [],
+      "notes": [
+        "Horaire fourni en ISO par l’API PandaScore. Les matchs annulés ou terminés sont exclus ; les jeux déjà couverts par Liquipedia et Riot sont ignorés pour éviter les doublons."
+      ],
+      "popularity": null,
+      "discovery": true,
+      "major": false,
+      "featured": false,
+      "art": "JEU",
+      "commercial": {
+        "affiliateUrl": null,
+        "sponsor": null,
+        "sponsored": false
+      },
+      "vpnContext": null,
+      "postponement": null,
+      "cancellation": null,
+      "programType": "livestream"
+    },
+    {
+      "id": "ps-1834888",
+      "slug": "ps-1834888",
+      "title": "FAZE.V vs GMG",
+      "summary": "Match [object Object] programmé selon le calendrier PandaScore (Kickoff Classic 2027). Les streams listés sont ceux référencés pour ce match ; l’horaire peut évoluer.",
+      "category": "esport",
+      "subcategory": "[object Object]",
+      "date": "2026-12-05",
+      "start": "2026-12-04T23:30:00Z",
+      "end": null,
+      "sourceTimezone": "UTC",
+      "participants": [
+        "FaZe Vegas",
+        "Gentle Green"
+      ],
+      "frenchPresence": null,
+      "frenchNote": "Non renseignée par la source",
+      "organizer": "Kickoff Classic 2027",
+      "broadcastOptions": [
+        {
+          "platform": "YouTube",
+          "label": "YouTube · officiel",
+          "url": "https://www.youtube.com/@CODLeague/live",
+          "access": "free",
+          "accountRequired": null,
+          "language": "en",
+          "countries": [],
+          "territoryNote": "Diffusion officielle référencée par PandaScore",
+          "confirmed": true,
+          "restrictions": "Stream officiel du match déclaré dans le calendrier PandaScore.",
+          "linkKind": "channel"
+        }
+      ],
+      "sources": [
+        {
+          "label": "PandaScore · calendrier des matchs",
+          "url": "https://pandascore.co/",
+          "sourceId": "pandascore",
+          "collectedAt": "2026-12-04T13:56:41.215Z"
+        }
+      ],
+      "status": "À venir",
+      "lastVerified": "2026-12-04T13:56:41.215Z",
+      "confirmation": "Match daté dans le calendrier PandaScore",
+      "schedule": [],
+      "notes": [
+        "Horaire fourni en ISO par l’API PandaScore. Les matchs annulés ou terminés sont exclus ; les jeux déjà couverts par Liquipedia et Riot sont ignorés pour éviter les doublons."
+      ],
+      "popularity": null,
+      "discovery": true,
+      "major": false,
+      "featured": false,
+      "art": "JEU",
+      "commercial": {
+        "affiliateUrl": null,
+        "sponsor": null,
+        "sponsored": false
+      },
+      "vpnContext": null,
+      "postponement": null,
+      "cancellation": null,
+      "programType": "livestream"
+    },
+    {
+      "id": "ps-1834951",
+      "slug": "ps-1834951",
+      "title": "Upper Bracket Semifinal 1: T1 vs WBG",
+      "summary": "Match Overwatch programmé selon le calendrier PandaScore (World Finals 2026). Les streams listés sont ceux référencés pour ce match ; l’horaire peut évoluer.",
+      "category": "esport",
+      "subcategory": "Overwatch",
+      "date": "2026-12-05",
+      "start": "2026-12-05T04:30:00Z",
+      "end": null,
+      "sourceTimezone": "UTC",
+      "participants": [
+        "T1",
+        "Weibo Gaming"
+      ],
+      "frenchPresence": null,
+      "frenchNote": "Non renseignée par la source",
+      "organizer": "World Finals 2026",
+      "broadcastOptions": [
+        {
+          "platform": "Twitch",
+          "label": "Twitch · officiel",
+          "url": "https://www.twitch.tv/ow_esports",
+          "access": "free",
+          "accountRequired": null,
+          "language": "en",
+          "countries": [],
+          "territoryNote": "Diffusion officielle référencée par PandaScore",
+          "confirmed": true,
+          "restrictions": "Stream officiel du match déclaré dans le calendrier PandaScore.",
+          "linkKind": "channel"
+        },
+        {
+          "platform": "Twitch",
+          "label": "Twitch · community",
+          "url": "https://www.twitch.tv/ow_esports_jp",
+          "access": "free",
+          "accountRequired": null,
+          "language": "ja",
+          "countries": [],
+          "territoryNote": "Diffusion communautaire référencée par PandaScore",
+          "confirmed": false,
+          "restrictions": "Stream communautaire ; canaux officiels possibles ailleurs.",
+          "linkKind": "channel"
+        }
+      ],
+      "sources": [
+        {
+          "label": "PandaScore · calendrier des matchs",
+          "url": "https://pandascore.co/",
+          "sourceId": "pandascore",
+          "collectedAt": "2026-12-04T13:56:41.215Z"
+        }
+      ],
+      "status": "À venir",
+      "lastVerified": "2026-12-04T13:56:41.215Z",
+      "confirmation": "Match daté dans le calendrier PandaScore",
+      "schedule": [],
+      "notes": [
+        "Horaire fourni en ISO par l’API PandaScore. Les matchs annulés ou terminés sont exclus ; les jeux déjà couverts par Liquipedia et Riot sont ignorés pour éviter les doublons."
+      ],
+      "popularity": null,
+      "discovery": true,
+      "major": false,
+      "featured": false,
+      "art": "JEU",
+      "commercial": {
+        "affiliateUrl": null,
+        "sponsor": null,
+        "sponsored": false
+      },
+      "vpnContext": null,
+      "postponement": null,
+      "cancellation": null,
+      "programType": "livestream"
+    },
+    {
+      "id": "ps-1836944",
+      "slug": "ps-1836944",
+      "title": "Round 2: TBD vs TBD",
+      "summary": "Match Honor of Kings programmé selon le calendrier PandaScore (2026). Les streams listés sont ceux référencés pour ce match ; l’horaire peut évoluer.",
+      "category": "esport",
+      "subcategory": "Honor of Kings",
+      "date": "2026-12-05",
+      "start": "2026-12-05T06:00:00Z",
+      "end": null,
+      "sourceTimezone": "UTC",
+      "participants": [],
+      "frenchPresence": null,
+      "frenchNote": "Non renseignée par la source",
+      "organizer": "2026",
+      "broadcastOptions": [
+        {
+          "platform": "YouTube",
+          "label": "YouTube · officiel",
+          "url": "https://www.youtube.com/@LienQuanMobileSportsGarena",
+          "access": "free",
+          "accountRequired": null,
+          "language": "en",
+          "countries": [],
+          "territoryNote": "Diffusion officielle référencée par PandaScore",
+          "confirmed": true,
+          "restrictions": "Stream officiel du match déclaré dans le calendrier PandaScore.",
+          "linkKind": "channel"
+        },
+        {
+          "platform": "Twitch",
+          "label": "Twitch · officiel",
+          "url": "https://www.twitch.tv/arenaofvalor",
+          "access": "free",
+          "accountRequired": null,
+          "language": "en",
+          "countries": [],
+          "territoryNote": "Diffusion officielle référencée par PandaScore",
+          "confirmed": true,
+          "restrictions": "Stream officiel du match déclaré dans le calendrier PandaScore.",
+          "linkKind": "channel"
+        }
+      ],
+      "sources": [
+        {
+          "label": "PandaScore · calendrier des matchs",
+          "url": "https://pandascore.co/",
+          "sourceId": "pandascore",
+          "collectedAt": "2026-12-04T13:56:41.215Z"
+        }
+      ],
+      "status": "À venir",
+      "lastVerified": "2026-12-04T13:56:41.215Z",
+      "confirmation": "Match daté dans le calendrier PandaScore",
+      "schedule": [],
+      "notes": [
+        "Horaire fourni en ISO par l’API PandaScore. Les matchs annulés ou terminés sont exclus ; les jeux déjà couverts par Liquipedia et Riot sont ignorés pour éviter les doublons."
+      ],
+      "popularity": null,
+      "discovery": true,
+      "major": false,
+      "featured": false,
+      "art": "JEU",
+      "commercial": {
+        "affiliateUrl": null,
+        "sponsor": null,
+        "sponsored": false
+      },
+      "vpnContext": null,
+      "postponement": null,
+      "cancellation": null,
+      "programType": "livestream"
+    },
+    {
+      "id": "ps-1834952",
+      "slug": "ps-1834952",
+      "title": "Upper Bracket Semifinal 2: ZETA vs CR",
+      "summary": "Match Overwatch programmé selon le calendrier PandaScore (World Finals 2026). Les streams listés sont ceux référencés pour ce match ; l’horaire peut évoluer.",
+      "category": "esport",
+      "subcategory": "Overwatch",
+      "date": "2026-12-05",
+      "start": "2026-12-05T06:15:00Z",
+      "end": null,
+      "sourceTimezone": "UTC",
+      "participants": [
+        "ZETA DIVISION",
+        "Crazy Raccoon"
+      ],
+      "frenchPresence": null,
+      "frenchNote": "Non renseignée par la source",
+      "organizer": "World Finals 2026",
+      "broadcastOptions": [
+        {
+          "platform": "Twitch",
+          "label": "Twitch · officiel",
+          "url": "https://www.twitch.tv/ow_esports",
+          "access": "free",
+          "accountRequired": null,
+          "language": "en",
+          "countries": [],
+          "territoryNote": "Diffusion officielle référencée par PandaScore",
+          "confirmed": true,
+          "restrictions": "Stream officiel du match déclaré dans le calendrier PandaScore.",
+          "linkKind": "channel"
+        },
+        {
+          "platform": "Twitch",
+          "label": "Twitch · community",
+          "url": "https://www.twitch.tv/ow_esports_jp",
+          "access": "free",
+          "accountRequired": null,
+          "language": "ja",
+          "countries": [],
+          "territoryNote": "Diffusion communautaire référencée par PandaScore",
+          "confirmed": false,
+          "restrictions": "Stream communautaire ; canaux officiels possibles ailleurs.",
+          "linkKind": "channel"
+        }
+      ],
+      "sources": [
+        {
+          "label": "PandaScore · calendrier des matchs",
+          "url": "https://pandascore.co/",
+          "sourceId": "pandascore",
+          "collectedAt": "2026-12-04T13:56:41.215Z"
+        }
+      ],
+      "status": "À venir",
+      "lastVerified": "2026-12-04T13:56:41.215Z",
+      "confirmation": "Match daté dans le calendrier PandaScore",
+      "schedule": [],
+      "notes": [
+        "Horaire fourni en ISO par l’API PandaScore. Les matchs annulés ou terminés sont exclus ; les jeux déjà couverts par Liquipedia et Riot sont ignorés pour éviter les doublons."
+      ],
+      "popularity": null,
+      "discovery": true,
+      "major": false,
+      "featured": false,
+      "art": "JEU",
+      "commercial": {
+        "affiliateUrl": null,
+        "sponsor": null,
+        "sponsored": false
+      },
+      "vpnContext": null,
+      "postponement": null,
+      "cancellation": null,
+      "programType": "livestream"
+    },
+    {
+      "id": "ps-1836945",
+      "slug": "ps-1836945",
+      "title": "Round 2: TBD vs TBD",
+      "summary": "Match Honor of Kings programmé selon le calendrier PandaScore (2026). Les streams listés sont ceux référencés pour ce match ; l’horaire peut évoluer.",
+      "category": "esport",
+      "subcategory": "Honor of Kings",
+      "date": "2026-12-05",
+      "start": "2026-12-05T08:00:00Z",
+      "end": null,
+      "sourceTimezone": "UTC",
+      "participants": [],
+      "frenchPresence": null,
+      "frenchNote": "Non renseignée par la source",
+      "organizer": "2026",
+      "broadcastOptions": [
+        {
+          "platform": "YouTube",
+          "label": "YouTube · officiel",
+          "url": "https://www.youtube.com/@LienQuanMobileSportsGarena",
+          "access": "free",
+          "accountRequired": null,
+          "language": "en",
+          "countries": [],
+          "territoryNote": "Diffusion officielle référencée par PandaScore",
+          "confirmed": true,
+          "restrictions": "Stream officiel du match déclaré dans le calendrier PandaScore.",
+          "linkKind": "channel"
+        },
+        {
+          "platform": "Twitch",
+          "label": "Twitch · officiel",
+          "url": "https://www.twitch.tv/arenaofvalor",
+          "access": "free",
+          "accountRequired": null,
+          "language": "en",
+          "countries": [],
+          "territoryNote": "Diffusion officielle référencée par PandaScore",
+          "confirmed": true,
+          "restrictions": "Stream officiel du match déclaré dans le calendrier PandaScore.",
+          "linkKind": "channel"
+        }
+      ],
+      "sources": [
+        {
+          "label": "PandaScore · calendrier des matchs",
+          "url": "https://pandascore.co/",
+          "sourceId": "pandascore",
+          "collectedAt": "2026-12-04T13:56:41.215Z"
+        }
+      ],
+      "status": "À venir",
+      "lastVerified": "2026-12-04T13:56:41.215Z",
+      "confirmation": "Match daté dans le calendrier PandaScore",
+      "schedule": [],
+      "notes": [
+        "Horaire fourni en ISO par l’API PandaScore. Les matchs annulés ou terminés sont exclus ; les jeux déjà couverts par Liquipedia et Riot sont ignorés pour éviter les doublons."
+      ],
+      "popularity": null,
+      "discovery": true,
+      "major": false,
+      "featured": false,
+      "art": "JEU",
+      "commercial": {
+        "affiliateUrl": null,
+        "sponsor": null,
+        "sponsored": false
+      },
+      "vpnContext": null,
+      "postponement": null,
+      "cancellation": null,
+      "programType": "livestream"
+    },
+    {
+      "id": "ps-1834960",
+      "slug": "ps-1834960",
+      "title": "Lower Bracket Quarterfinal 1: DAL vs TBD",
+      "summary": "Match Overwatch programmé selon le calendrier PandaScore (World Finals 2026). Les streams listés sont ceux référencés pour ce match ; l’horaire peut évoluer.",
+      "category": "esport",
+      "subcategory": "Overwatch",
+      "date": "2026-12-05",
+      "start": "2026-12-05T08:00:00Z",
+      "end": null,
+      "sourceTimezone": "UTC",
+      "participants": [
+        "Dallas Fuel"
+      ],
+      "frenchPresence": null,
+      "frenchNote": "Non renseignée par la source",
+      "organizer": "World Finals 2026",
+      "broadcastOptions": [
+        {
+          "platform": "Twitch",
+          "label": "Twitch · officiel",
+          "url": "https://www.twitch.tv/ow_esports",
+          "access": "free",
+          "accountRequired": null,
+          "language": "en",
+          "countries": [],
+          "territoryNote": "Diffusion officielle référencée par PandaScore",
+          "confirmed": true,
+          "restrictions": "Stream officiel du match déclaré dans le calendrier PandaScore.",
+          "linkKind": "channel"
+        },
+        {
+          "platform": "Twitch",
+          "label": "Twitch · community",
+          "url": "https://www.twitch.tv/ow_esports_jp",
+          "access": "free",
+          "accountRequired": null,
+          "language": "ja",
+          "countries": [],
+          "territoryNote": "Diffusion communautaire référencée par PandaScore",
+          "confirmed": false,
+          "restrictions": "Stream communautaire ; canaux officiels possibles ailleurs.",
+          "linkKind": "channel"
+        }
+      ],
+      "sources": [
+        {
+          "label": "PandaScore · calendrier des matchs",
+          "url": "https://pandascore.co/",
+          "sourceId": "pandascore",
+          "collectedAt": "2026-12-04T13:56:41.215Z"
+        }
+      ],
+      "status": "À venir",
+      "lastVerified": "2026-12-04T13:56:41.215Z",
+      "confirmation": "Match daté dans le calendrier PandaScore",
+      "schedule": [],
+      "notes": [
+        "Horaire fourni en ISO par l’API PandaScore. Les matchs annulés ou terminés sont exclus ; les jeux déjà couverts par Liquipedia et Riot sont ignorés pour éviter les doublons."
+      ],
+      "popularity": null,
+      "discovery": true,
+      "major": false,
+      "featured": false,
+      "art": "JEU",
+      "commercial": {
+        "affiliateUrl": null,
+        "sponsor": null,
+        "sponsored": false
+      },
+      "vpnContext": null,
+      "postponement": null,
+      "cancellation": null,
+      "programType": "livestream"
+    },
+    {
+      "id": "ps-1834961",
+      "slug": "ps-1834961",
+      "title": "Lower Bracket Quarterfinal 2: TBD vs TBD",
+      "summary": "Match Overwatch programmé selon le calendrier PandaScore (World Finals 2026). Les streams listés sont ceux référencés pour ce match ; l’horaire peut évoluer.",
+      "category": "esport",
+      "subcategory": "Overwatch",
+      "date": "2026-12-05",
+      "start": "2026-12-05T09:45:00Z",
+      "end": null,
+      "sourceTimezone": "UTC",
+      "participants": [],
+      "frenchPresence": null,
+      "frenchNote": "Non renseignée par la source",
+      "organizer": "World Finals 2026",
+      "broadcastOptions": [
+        {
+          "platform": "Twitch",
+          "label": "Twitch · officiel",
+          "url": "https://www.twitch.tv/ow_esports",
+          "access": "free",
+          "accountRequired": null,
+          "language": "en",
+          "countries": [],
+          "territoryNote": "Diffusion officielle référencée par PandaScore",
+          "confirmed": true,
+          "restrictions": "Stream officiel du match déclaré dans le calendrier PandaScore.",
+          "linkKind": "channel"
+        },
+        {
+          "platform": "Twitch",
+          "label": "Twitch · community",
+          "url": "https://www.twitch.tv/ow_esports_jp",
+          "access": "free",
+          "accountRequired": null,
+          "language": "ja",
+          "countries": [],
+          "territoryNote": "Diffusion communautaire référencée par PandaScore",
+          "confirmed": false,
+          "restrictions": "Stream communautaire ; canaux officiels possibles ailleurs.",
+          "linkKind": "channel"
+        }
+      ],
+      "sources": [
+        {
+          "label": "PandaScore · calendrier des matchs",
+          "url": "https://pandascore.co/",
+          "sourceId": "pandascore",
+          "collectedAt": "2026-12-04T13:56:41.215Z"
+        }
+      ],
+      "status": "À venir",
+      "lastVerified": "2026-12-04T13:56:41.215Z",
+      "confirmation": "Match daté dans le calendrier PandaScore",
+      "schedule": [],
+      "notes": [
+        "Horaire fourni en ISO par l’API PandaScore. Les matchs annulés ou terminés sont exclus ; les jeux déjà couverts par Liquipedia et Riot sont ignorés pour éviter les doublons."
+      ],
+      "popularity": null,
+      "discovery": true,
+      "major": false,
+      "featured": false,
+      "art": "JEU",
+      "commercial": {
+        "affiliateUrl": null,
+        "sponsor": null,
+        "sponsored": false
+      },
+      "vpnContext": null,
+      "postponement": null,
+      "cancellation": null,
+      "programType": "livestream"
+    },
+    {
+      "id": "ps-1836946",
+      "slug": "ps-1836946",
+      "title": "Round 2: TBD vs TBD",
+      "summary": "Match Honor of Kings programmé selon le calendrier PandaScore (2026). Les streams listés sont ceux référencés pour ce match ; l’horaire peut évoluer.",
+      "category": "esport",
+      "subcategory": "Honor of Kings",
+      "date": "2026-12-05",
+      "start": "2026-12-05T10:00:00Z",
+      "end": null,
+      "sourceTimezone": "UTC",
+      "participants": [],
+      "frenchPresence": null,
+      "frenchNote": "Non renseignée par la source",
+      "organizer": "2026",
+      "broadcastOptions": [
+        {
+          "platform": "YouTube",
+          "label": "YouTube · officiel",
+          "url": "https://www.youtube.com/@LienQuanMobileSportsGarena",
+          "access": "free",
+          "accountRequired": null,
+          "language": "en",
+          "countries": [],
+          "territoryNote": "Diffusion officielle référencée par PandaScore",
+          "confirmed": true,
+          "restrictions": "Stream officiel du match déclaré dans le calendrier PandaScore.",
+          "linkKind": "channel"
+        },
+        {
+          "platform": "Twitch",
+          "label": "Twitch · officiel",
+          "url": "https://www.twitch.tv/arenaofvalor",
+          "access": "free",
+          "accountRequired": null,
+          "language": "en",
+          "countries": [],
+          "territoryNote": "Diffusion officielle référencée par PandaScore",
+          "confirmed": true,
+          "restrictions": "Stream officiel du match déclaré dans le calendrier PandaScore.",
+          "linkKind": "channel"
+        }
+      ],
+      "sources": [
+        {
+          "label": "PandaScore · calendrier des matchs",
+          "url": "https://pandascore.co/",
+          "sourceId": "pandascore",
+          "collectedAt": "2026-12-04T13:56:41.215Z"
+        }
+      ],
+      "status": "À venir",
+      "lastVerified": "2026-12-04T13:56:41.215Z",
+      "confirmation": "Match daté dans le calendrier PandaScore",
+      "schedule": [],
+      "notes": [
+        "Horaire fourni en ISO par l’API PandaScore. Les matchs annulés ou terminés sont exclus ; les jeux déjà couverts par Liquipedia et Riot sont ignorés pour éviter les doublons."
+      ],
+      "popularity": null,
+      "discovery": true,
+      "major": false,
+      "featured": false,
+      "art": "JEU",
+      "commercial": {
+        "affiliateUrl": null,
+        "sponsor": null,
+        "sponsored": false
+      },
+      "vpnContext": null,
+      "postponement": null,
+      "cancellation": null,
+      "programType": "livestream"
+    },
+    {
+      "id": "oe-multi2027",
+      "slug": "oe-b7c0deacfb61",
+      "title": "Multithon 2027",
+      "summary": "Marathon de speedrun annoncé sur Oengus, diffusé sur la chaîne Twitch de l’événement. Le planning des runs peut évoluer.",
+      "category": "créateurs",
+      "subcategory": "Speedrun",
+      "date": "2027-04-01",
+      "start": "2027-04-01T16:00:00.000Z",
+      "end": "2027-04-05T06:59:00.000Z",
+      "sourceTimezone": "UTC",
+      "participants": [],
+      "frenchPresence": null,
+      "frenchNote": "Non renseignée par la source",
+      "organizer": "Oengus · Multithon 2027",
+      "broadcastOptions": [
+        {
+          "platform": "Twitch",
+          "label": "Twitch · multithon",
+          "url": "https://www.twitch.tv/multithon",
+          "access": "free",
+          "accountRequired": false,
+          "language": "À vérifier",
+          "countries": [],
+          "territoryNote": "Chaîne officielle du marathon déclarée sur Oengus",
+          "confirmed": true,
+          "restrictions": "Diffusion annoncée par l’organisateur ; le flux actif n’est pas surveillé.",
+          "linkKind": "channel"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Oengus · marathon",
+          "url": "https://oengus.io/marathon/multi2027",
+          "sourceId": "oengus",
+          "collectedAt": "2026-12-04T13:56:43.584Z"
+        }
+      ],
+      "status": "À venir",
+      "lastVerified": "2026-12-04T13:56:43.584Z",
+      "confirmation": "Marathon listé dans l’API publique Oengus",
+      "schedule": [],
+      "notes": [
+        "Dates ISO fournies par l’API Oengus. Le détail des runs est publié par l’organisateur sur la page du marathon."
+      ],
+      "popularity": null,
+      "discovery": true,
+      "major": false,
+      "featured": false,
+      "art": "LIVE",
       "commercial": {
         "affiliateUrl": null,
         "sponsor": null,
