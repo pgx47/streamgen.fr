@@ -186,12 +186,12 @@
       "lastSuccessfulCheck": null
     },
     "7462325e28d40459c696cd02": {
-      "checkedDay": "2026-12-02",
+      "checkedDay": "2026-12-04",
       "assetKey": null,
       "lastSuccessfulCheck": null
     },
     "ec4d7b8d3efd21e0c57817fb": {
-      "checkedDay": "2026-12-02",
+      "checkedDay": "2026-12-04",
       "assetKey": null,
       "lastSuccessfulCheck": null
     },
@@ -296,7 +296,7 @@
       "lastSuccessfulCheck": null
     },
     "953549bc4aef799722c5308d": {
-      "checkedDay": "2026-12-02",
+      "checkedDay": "2026-12-04",
       "assetKey": null,
       "lastSuccessfulCheck": null
     },
@@ -421,17 +421,22 @@
       "lastSuccessfulCheck": null
     },
     "f698724d62717309ebaf6796": {
-      "checkedDay": "2026-12-02",
+      "checkedDay": "2026-12-04",
       "assetKey": null,
       "lastSuccessfulCheck": null
     },
     "622d925d0dd6373f61e874bc": {
-      "checkedDay": "2026-12-02",
+      "checkedDay": "2026-12-04",
       "assetKey": null,
       "lastSuccessfulCheck": null
     },
     "2eadcdce99a7d453a30fd92b": {
       "checkedDay": "2026-11-29",
+      "assetKey": null,
+      "lastSuccessfulCheck": null
+    },
+    "d52f42575e8ab99a50472791": {
+      "checkedDay": "2026-12-04",
       "assetKey": null,
       "lastSuccessfulCheck": null
     }
@@ -519,6 +524,9 @@
       "newAssets": 0
     },
     "2026-12-02": {
+      "newAssets": 0
+    },
+    "2026-12-04": {
       "newAssets": 0
     }
   }

@@ -1,17 +1,60 @@
 {
-  "checkedAt": "2026-12-02T21:39:43.944Z",
+  "checkedAt": "2026-12-04T01:11:41.256Z",
   "mode": "scheduled",
   "subjectsChecked": 6,
-  "assignedEvents": 1,
+  "assignedEvents": 0,
   "storedAssets": 7,
   "newAssetsToday": 0,
-  "pending": [],
+  "pending": [
+    {
+      "subject": "[LIVE Pôle France BasketBall] LF2 PFBB 🆚 GCO Rouen Bihorel",
+      "sourceUrl": "https://www.youtube.com/@FFBB_Officiel/streams",
+      "imageUrl": "https://yt3.googleusercontent.com/ytc/AIdro_nWA1YETUCCIuAfeUvpJKveSp-3100QYxOLJEaAbe0obQc=s900-c-k-c0x00ffffff-no-rj",
+      "status": "pending",
+      "reason": "Aperçu repéré, mais licence et correspondance exactes non établies"
+    },
+    {
+      "subject": "[LIVE Pôle France BasketBall] NF1 PFBB 🆚 Paris Basketball",
+      "sourceUrl": "https://www.youtube.com/@FFBB_Officiel/streams",
+      "imageUrl": "https://yt3.googleusercontent.com/ytc/AIdro_nWA1YETUCCIuAfeUvpJKveSp-3100QYxOLJEaAbe0obQc=s900-c-k-c0x00ffffff-no-rj",
+      "status": "pending",
+      "reason": "Aperçu repéré, mais licence et correspondance exactes non établies"
+    },
+    {
+      "subject": "[LIVE Pôle France BasketBall] LF2 PFBB 🆚 Saint-Amand PH",
+      "sourceUrl": "https://www.youtube.com/@FFBB_Officiel/streams",
+      "imageUrl": "https://yt3.googleusercontent.com/ytc/AIdro_nWA1YETUCCIuAfeUvpJKveSp-3100QYxOLJEaAbe0obQc=s900-c-k-c0x00ffffff-no-rj",
+      "status": "pending",
+      "reason": "Aperçu repéré, mais licence et correspondance exactes non établies"
+    },
+    {
+      "subject": "[LIVE Pôle France BasketBall] LF2 PFBB 🆚 Montbrison Féminines BC",
+      "sourceUrl": "https://www.youtube.com/@FFBB_Officiel/streams",
+      "imageUrl": "https://yt3.googleusercontent.com/ytc/AIdro_nWA1YETUCCIuAfeUvpJKveSp-3100QYxOLJEaAbe0obQc=s900-c-k-c0x00ffffff-no-rj",
+      "status": "pending",
+      "reason": "Aperçu repéré, mais licence et correspondance exactes non établies"
+    },
+    {
+      "subject": "[LIVE Pôle France BasketBall] NF1 PFBB 🆚 BF Escaudain PH",
+      "sourceUrl": "https://www.youtube.com/@FFBB_Officiel/streams",
+      "imageUrl": "https://yt3.googleusercontent.com/ytc/AIdro_nWA1YETUCCIuAfeUvpJKveSp-3100QYxOLJEaAbe0obQc=s900-c-k-c0x00ffffff-no-rj",
+      "status": "pending",
+      "reason": "Aperçu repéré, mais licence et correspondance exactes non établies"
+    },
+    {
+      "subject": "[LIVE Pôle France BasketBall] LF2 PFBB 🆚 Feytiat Basket 87",
+      "sourceUrl": "https://www.youtube.com/@FFBB_Officiel/streams",
+      "imageUrl": "https://yt3.googleusercontent.com/ytc/AIdro_nWA1YETUCCIuAfeUvpJKveSp-3100QYxOLJEaAbe0obQc=s900-c-k-c0x00ffffff-no-rj",
+      "status": "pending",
+      "reason": "Aperçu repéré, mais licence et correspondance exactes non établies"
+    }
+  ],
   "results": [
     {
-      "subject": "[LIVE Pôle France BasketBall] NF1 PFBB 🆚 Paris Basketball",
-      "stage": "official",
-      "status": "error",
-      "error": "fetch failed"
+      "subject": "[LIVE Pôle France BasketBall] LF2 PFBB 🆚 GCO Rouen Bihorel",
+      "status": "fallback",
+      "candidates": 0,
+      "assetKey": null
     },
     {
       "subject": "[LIVE Pôle France BasketBall] NF1 PFBB 🆚 Paris Basketball",
@@ -21,21 +64,9 @@
     },
     {
       "subject": "[LIVE Pôle France BasketBall] LF2 PFBB 🆚 Saint-Amand PH",
-      "stage": "official",
-      "status": "error",
-      "error": "fetch failed"
-    },
-    {
-      "subject": "[LIVE Pôle France BasketBall] LF2 PFBB 🆚 Saint-Amand PH",
       "status": "fallback",
       "candidates": 0,
       "assetKey": null
-    },
-    {
-      "subject": "[LIVE Pôle France BasketBall] LF2 PFBB 🆚 Montbrison Féminines BC",
-      "stage": "official",
-      "status": "error",
-      "error": "fetch failed"
     },
     {
       "subject": "[LIVE Pôle France BasketBall] LF2 PFBB 🆚 Montbrison Féminines BC",
@@ -45,36 +76,12 @@
     },
     {
       "subject": "[LIVE Pôle France BasketBall] NF1 PFBB 🆚 BF Escaudain PH",
-      "stage": "official",
-      "status": "error",
-      "error": "fetch failed"
-    },
-    {
-      "subject": "[LIVE Pôle France BasketBall] NF1 PFBB 🆚 BF Escaudain PH",
       "status": "fallback",
       "candidates": 0,
       "assetKey": null
     },
     {
       "subject": "[LIVE Pôle France BasketBall] LF2 PFBB 🆚 Feytiat Basket 87",
-      "stage": "official",
-      "status": "error",
-      "error": "fetch failed"
-    },
-    {
-      "subject": "[LIVE Pôle France BasketBall] LF2 PFBB 🆚 Feytiat Basket 87",
-      "status": "fallback",
-      "candidates": 0,
-      "assetKey": null
-    },
-    {
-      "subject": "[LIVE Pôle France BasketBall] NF1 PFBB 🆚 BC Franconville",
-      "stage": "official",
-      "status": "error",
-      "error": "fetch failed"
-    },
-    {
-      "subject": "[LIVE Pôle France BasketBall] NF1 PFBB 🆚 BC Franconville",
       "status": "fallback",
       "candidates": 0,
       "assetKey": null
