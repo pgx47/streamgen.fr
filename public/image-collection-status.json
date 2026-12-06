@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T13:35:40.050Z",
+  "checkedAt": "2026-12-06T22:51:24.404Z",
   "mode": "scheduled",
   "subjectsChecked": 6,
   "assignedEvents": 0,
@@ -7,42 +7,7 @@
   "newAssetsToday": 0,
   "pending": [
     {
-      "subject": "[LIVE Pôle France BasketBall] NF1 PFBB 🆚 BC Franconville",
-      "sourceUrl": "https://www.youtube.com/@FFBB_Officiel/streams",
-      "imageUrl": "https://yt3.googleusercontent.com/ytc/AIdro_nWA1YETUCCIuAfeUvpJKveSp-3100QYxOLJEaAbe0obQc=s900-c-k-c0x00ffffff-no-rj",
-      "status": "pending",
-      "reason": "Aperçu repéré, mais licence et correspondance exactes non établies"
-    },
-    {
-      "subject": "[LIVE Pôle France BasketBall] LF2 PFBB 🆚 Geispolsheim CJS",
-      "sourceUrl": "https://www.youtube.com/@FFBB_Officiel/streams",
-      "imageUrl": "https://yt3.googleusercontent.com/ytc/AIdro_nWA1YETUCCIuAfeUvpJKveSp-3100QYxOLJEaAbe0obQc=s900-c-k-c0x00ffffff-no-rj",
-      "status": "pending",
-      "reason": "Aperçu repéré, mais licence et correspondance exactes non établies"
-    },
-    {
-      "subject": "[LIVE Pôle France BasketBall] LF2 PFBB 🆚 CO Trith Basket PH",
-      "sourceUrl": "https://www.youtube.com/@FFBB_Officiel/streams",
-      "imageUrl": "https://yt3.googleusercontent.com/ytc/AIdro_nWA1YETUCCIuAfeUvpJKveSp-3100QYxOLJEaAbe0obQc=s900-c-k-c0x00ffffff-no-rj",
-      "status": "pending",
-      "reason": "Aperçu repéré, mais licence et correspondance exactes non établies"
-    },
-    {
-      "subject": "[LIVE Pôle France BasketBall] NF1 PFBB 🆚 Estaires BC",
-      "sourceUrl": "https://www.youtube.com/@FFBB_Officiel/streams",
-      "imageUrl": "https://yt3.googleusercontent.com/ytc/AIdro_nWA1YETUCCIuAfeUvpJKveSp-3100QYxOLJEaAbe0obQc=s900-c-k-c0x00ffffff-no-rj",
-      "status": "pending",
-      "reason": "Aperçu repéré, mais licence et correspondance exactes non établies"
-    },
-    {
-      "subject": "[LIVE Pôle France BasketBall] NF1 PFBB 🆚 ASA Sceaux",
-      "sourceUrl": "https://www.youtube.com/@FFBB_Officiel/streams",
-      "imageUrl": "https://yt3.googleusercontent.com/ytc/AIdro_nWA1YETUCCIuAfeUvpJKveSp-3100QYxOLJEaAbe0obQc=s900-c-k-c0x00ffffff-no-rj",
-      "status": "pending",
-      "reason": "Aperçu repéré, mais licence et correspondance exactes non établies"
-    },
-    {
-      "subject": "[LIVE Pôle France BasketBall] LF2 PFBB 🆚 USO Mondeville",
+      "subject": "[LIVE Pôle France BasketBall] LF2 PFBB 🆚 Champagne Basket Féminin",
       "sourceUrl": "https://www.youtube.com/@FFBB_Officiel/streams",
       "imageUrl": "https://yt3.googleusercontent.com/ytc/AIdro_nWA1YETUCCIuAfeUvpJKveSp-3100QYxOLJEaAbe0obQc=s900-c-k-c0x00ffffff-no-rj",
       "status": "pending",
@@ -51,37 +16,37 @@
   ],
   "results": [
     {
-      "subject": "[LIVE Pôle France BasketBall] NF1 PFBB 🆚 BC Franconville",
+      "subject": "[LIVE Pôle France BasketBall] LF2 PFBB 🆚 Champagne Basket Féminin",
       "status": "fallback",
       "candidates": 0,
       "assetKey": null
     },
     {
-      "subject": "[LIVE Pôle France BasketBall] LF2 PFBB 🆚 Geispolsheim CJS",
+      "subject": "Prague International Chess Festival",
       "status": "fallback",
       "candidates": 0,
       "assetKey": null
     },
     {
-      "subject": "[LIVE Pôle France BasketBall] LF2 PFBB 🆚 CO Trith Basket PH",
+      "subject": "XI Open Internacional Semana Santa San Vicente del Raspeig",
       "status": "fallback",
       "candidates": 0,
       "assetKey": null
     },
     {
-      "subject": "[LIVE Pôle France BasketBall] NF1 PFBB 🆚 Estaires BC",
+      "subject": "Oengus · FINNRUNS Winter 2027",
       "status": "fallback",
       "candidates": 0,
       "assetKey": null
     },
     {
-      "subject": "[LIVE Pôle France BasketBall] NF1 PFBB 🆚 ASA Sceaux",
+      "subject": "Oengus · Celets Speed Together 2026",
       "status": "fallback",
       "candidates": 0,
       "assetKey": null
     },
     {
-      "subject": "[LIVE Pôle France BasketBall] LF2 PFBB 🆚 USO Mondeville",
+      "subject": "Oengus · Indie Horror Speedruns Marathon 2026",
       "status": "fallback",
       "candidates": 0,
       "assetKey": null
