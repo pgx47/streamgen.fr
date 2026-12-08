@@ -2,23 +2,23 @@
   "items": {
     "monitor:riot-primer": {
       "hash": "d193a442385a937dac993f0a3ad5fd1007c0e96b5c1d449f53b547996b2acf69",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:wtt-french": {
-      "hash": "005f7f80c1a96539d1c29557ad48f16750608cc815c11ebad00b78368cfb1b35",
-      "checkedDay": "2026-12-07"
+      "hash": "0eca1381950b6b30d2a617d5aa6550fef1fd6afb5024298c9e0e28b3c7681d3a",
+      "checkedDay": "2026-12-08"
     },
     "monitor:f1-us": {
-      "hash": "bf708476f3dcd759a86dfd419d066b563f647a7c905e6f1366715c01c45ce4c0",
-      "checkedDay": "2026-12-07"
+      "hash": "46a16cabf98f21670c8bb6da06f680352369785de086780add4400654a6c3d67",
+      "checkedDay": "2026-12-08"
     },
     "monitor:nfl-time": {
       "hash": "ad054fe44aaa68d58f18b6398ea3ed31529f463e0952d96af853b0961f84c677",
       "checkedDay": "2026-10-26"
     },
     "monitor:f1-mx": {
-      "hash": "dbe27dc45074d5d9017bf79f2b80bdb917ef9a2cbfd70e822a58051643a9d2c6",
-      "checkedDay": "2026-12-07"
+      "hash": "167188a3770a51075051f62ae216c972cd36239ca2ffc5adf69fa179bcf68a05",
+      "checkedDay": "2026-12-08"
     },
     "monitor:nfl-tv": {
       "hash": "2dee2766314adb6294f3170c5370167d4c6c200f0ac47d4650580bf0ccb04819",
@@ -26,11 +26,11 @@
     },
     "monitor:ifb-tv": {
       "hash": "3001f791a7d2affa0d054dd0e82f8c30fa061a22a9e6ba0987d7966cb1a5784d",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:capcom": {
       "hash": "bb49ca1322ccfe3c4413edbba91a369e0c66b76818d67a9bbe627403cba443b5",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:ijf": {
       "hash": "603c43280209c792b89ea6cee79c89b1b0e482883b23de69d830ab4804d734b1",
@@ -38,15 +38,15 @@
     },
     "monitor:pgw": {
       "hash": "842554e8243d893a80280e5e6dc2c04c1d6ca15571567df21aaf4cfd03d5c75e",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:rhum-tv": {
       "hash": "0a9d267ff282f5ca02e2c44c39a2f160dadeecd4bd12cc6d6df08e81e6cc8aa0",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:inoxtag": {
       "hash": "251bf3eab79dd54a2cc2713352c12b72d109f1c7a1054ff22c1b666a3217b598",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "eurovision-sport-df9d65682c759740": {
       "hash": "d40810a26dfed6a57c2e4dc2a7fffd2fbbd4fb19445e8e71652af23ad04525de",
@@ -109,11 +109,11 @@
     },
     "monitor:riot-valorant-broadcast": {
       "hash": "87d435a709f2d038d06c6854b218cf69a5532876f8dac4f3e2bc10c7abe0be6a",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:riot-valorant-schedule": {
       "hash": "bc2ce79eebcb64cb4c1b5cad52f1c54e2cd6efd34cffbaf593c801d3de134f72",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "twitch-domingo-0f72d3756e00a94b": {
       "hash": "aa871a073b93bcdad322d8e502fb395f8a7588687a9895d2591b196322f0c0dc",
@@ -167,83 +167,83 @@
     },
     "monitor:redbull-live-b71442187dfb": {
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:arte-concert-live": {
       "hash": "a3501e20337ab65bb81a83bca95205c0c159b87fe5f18919f00a8cf5b6506f5b",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:cern-webcast": {
-      "hash": "8fd8eb6beafb35fe86ef6c7b5ef1c9bb6b83e571b4ded3be4a5699d167632b70",
-      "checkedDay": "2026-12-07"
+      "hash": "f43be232f962e9b75e64849d187350304ffbec13be0e096f6ee0f860ad5895bb",
+      "checkedDay": "2026-12-08"
     },
     "monitor:cern-indico-1743465": {
       "hash": "4f9f34ffef69dcdea35229c179ae9a6ec51f76e6605a442235df972dc015a605",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:cern-indico-1743445": {
       "hash": "f4766376abef6f3d7b806ab8bd2f6923f757a8f29abf5a34ff569d8222795a9a",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:spacex-upcoming": {
       "hash": "78a100d601ba486c1baf90a7500b083b80300edc54311c6c4930e36d61d392d3",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:spacex-timings": {
-      "hash": "4128b6b25c5f5a11f0f3febe19a7e2d8f94368b60f54437c9c64be47cb0fa6ca",
-      "checkedDay": "2026-12-07"
+      "hash": "364f8d12e41495a36fefee67fafe91edd34ca177afda9048a7b54f43e33cdfb8",
+      "checkedDay": "2026-12-08"
     },
     "monitor:cern-indico-1745596": {
       "hash": "b645445bc4b748dd90c34bf41f518bdd1833f7620f7f93077de48e3c06f8b99f",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:cern-indico-1745114": {
       "hash": "8ede06ee2cd473b0b7cf41bdf507c7792a5c0ebdf46be745ada10eef8cbf1182",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:spacex-mission-sl-15-18": {
       "hash": "afd623b148154a550bb1f644012892cc725dcb383cd68fdf05f1665b09e355bc",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:spacex-mission-sl-15-16": {
       "hash": "afd623b148154a550bb1f644012892cc725dcb383cd68fdf05f1665b09e355bc",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:francetv-sport-week": {
-      "hash": "bc927fbb06cdcc2d72e20a1f767a7902870aecb355f2da236f90d99a5aec6953",
-      "checkedDay": "2026-12-07"
+      "hash": "6b26e9fc899e697435e4703d599dc0d5d41c07897bf95a7e9f049766813ed49a",
+      "checkedDay": "2026-12-08"
     },
     "monitor:space-devs-upcoming": {
-      "hash": "362c0893688984437313b0147e72653d107396112e7316e14702876c3b20366a",
-      "checkedDay": "2026-12-07"
+      "hash": "e84128702505e863e1ac9152c706c6fad8677b14ced3601405bbadb90609d611",
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-rolandgarros": {
       "hash": "c2906f6f58e0379a2f20c35297f2bc2ad3244d99ec0ac1a1bf5b50a0994f6511",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-fff": {
       "hash": "f7e4047ded770972386a1a1bdc0ea036e69f2063e0895573b816f0cebe341b6f",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-ffbb_officiel": {
       "hash": "19064052966228355f7e2d4c59c40ed618d58d9fbf67a9852ca4949c4221349a",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-collegedefrance": {
       "hash": "b560d834513d51c52704ad89a6f80667876648422a0f738a4ab04a9a77d57004",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-nasa": {
       "hash": "92f8445a05ea29abf2e77e02cc2748557eeb3fbc833c0421b46d213e44d9e807",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-europeanspaceagency": {
       "hash": "e7c063d61136cd6aed30fb35ad7abeaffac987186280171390c6251551db8a35",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:startgg": {
       "hash": "b1887760c72253506fd412159560c2015bf13df9e95a6bd92bf5c43b44579e29",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:lichess": {
       "hash": "ffe6ee13b3b8c6d8cb9d61f2dfc7938eea073f89ffd2a1d21d706e942d7c13af",
@@ -251,35 +251,35 @@
     },
     "monitor:oengus": {
       "hash": "cd3534384037678989c87d4bc4af7ea9ca67a3aee37d85fc8430a231827a27dc",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-senat": {
       "hash": "6bc79006e0bfaba5e5ca0c8dae78aa1905ba6f8d6a257bdd4382c2cad942a4b5",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-fiaformulae": {
       "hash": "320e7e06913393c0c66d690df3c9b7e1f75704e51b98aecc34b32b9b8fc7b52b",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-playstation": {
       "hash": "79adb29bfaff54074fccf44922d9127ab9f56bb9e7b882718d62ea5b3f9a7dd7",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-publicsenat": {
       "hash": "1aa6a855238127749291c58ea826b2487108543d86e132cd363d4bbe534f38f6",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:pgl-1a60458a4466": {
       "hash": "156f1442174881502969f82d1d6227d271ab041db678a313db3e3695050d2e9f",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-thegameawards": {
       "hash": "ea6403377584a0796331d1f90b01a544c178a011f4edfac83011c131fa963cc3",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-nintendofr": {
       "hash": "71b9a873cf036962f087bde2e2f69939583b9daeab5bb68783c570cec47ec37b",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:pgl-1a60458a4466-groups": {
       "hash": "d116995a54865dc0f95d6103a4303ed14a3bc394ac4d16623664871b57d626fe",
@@ -290,12 +290,12 @@
       "checkedDay": "2026-11-21"
     },
     "monitor:pgl-1a60458a4466-blast": {
-      "hash": "91c28e64ab3128326eeda10c03eecb9372622c9d0e65099dc6820e3f29dd0799",
-      "checkedDay": "2026-12-07"
+      "hash": "d9eb775a9c51c82f5c07d2a06cb2e07c951179399fa84d04caa03143af1370eb",
+      "checkedDay": "2026-12-08"
     },
     "monitor:pgl-youtube": {
       "hash": "d0ff6c0702068d832d5966075e337e718070bc6d5cd653ffdffaad6c6513cb13",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "twitch-ultia-bc5c033cfbe9c946": {
       "hash": "ad9f72f0ae4a15cd08017971b332171a988c9497a792f037527c2917359b66f7",
@@ -324,15 +324,15 @@
     },
     "monitor:spacex-mission-sl-15-21": {
       "hash": "afd623b148154a550bb1f644012892cc725dcb383cd68fdf05f1665b09e355bc",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:redbull-live-a779e5af11f5": {
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:redbull-live-6a3df2d487e6": {
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "twitch-domingo-32e342e341b5681f": {
       "hash": "6a8edf04cd3b1ee0c98a568bce961cd8eddb44856b1042c303ae381b76f18619",
@@ -361,7 +361,7 @@
     },
     "monitor:spacex-mission-ussf432": {
       "hash": "afd623b148154a550bb1f644012892cc725dcb383cd68fdf05f1665b09e355bc",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "twitch-ponce-695c19b923c04f1f": {
       "hash": "aa5a21697ace39b25b004660e8a253761e9fcc926d615fe6337b4181b5b35173",
@@ -409,12 +409,12 @@
       "editorialDone": false
     },
     "monitor:cern-indico-1745623": {
-      "hash": "bd2f23f1417331dcbddb5ab077c11c401a54af038839cb2078f85fc36b0febe7",
-      "checkedDay": "2026-12-07"
+      "hash": "1a76746f0b6d3057a0060c8aed73bca4fc1a5f7190db26dc3d74066e309c830f",
+      "checkedDay": "2026-12-08"
     },
     "monitor:cern-indico-1709015": {
       "hash": "c432306ae0d6fff41e6d47a595b6d2ad165c351c141f5343ef2b19676303b725",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "eurovision-sport-c4856aed75d45b54": {
       "hash": "df836d127ff1f3e565bd49eb0d6621b8efa1e43e7700e3c26195799965531634",
@@ -513,23 +513,23 @@
     },
     "monitor:spacex-mission-ussf627": {
       "hash": "afd623b148154a550bb1f644012892cc725dcb383cd68fdf05f1665b09e355bc",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:cern-indico-1748475": {
       "hash": "165853b2231c4aa1a56cb0e50327d3694a520e26fe9538e2d615ba3f2a727f4f",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:cern-indico-1567687": {
       "hash": "0dbd07afde3d724d309a3fa517c82df048bad1619e1c35451ff32a79d945e874",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:spacex-mission-ussf317": {
       "hash": "afd623b148154a550bb1f644012892cc725dcb383cd68fdf05f1665b09e355bc",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:redbull-live-8346cdb559a7": {
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "twitch-domingo-a35aaecb16d31e22": {
       "hash": "f154913429f28d717f828d2f8fa5cb98fca7bf731dd869860979621776e06809",
@@ -628,11 +628,11 @@
     },
     "monitor:cern-indico-1751604": {
       "hash": "64d817f35560a06986343214ec1d8dad1d696fd5f955c8092193c1bf086d9e2e",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:cern-indico-1751601": {
       "hash": "45d5aedb660b87ee30b26a0fa38f5435d9aeb3c04716a32f6e909c89f14f0402",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "twitch-ponce-fb1249ed40f00050": {
       "hash": "3de6274033e4d5dd66c404a79d331a5b61d2083ee52bc467722d3403a25f4f4a",
@@ -641,7 +641,7 @@
     },
     "monitor:spacex-mission-ussf266": {
       "hash": "afd623b148154a550bb1f644012892cc725dcb383cd68fdf05f1665b09e355bc",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "eurovision-sport-5627348679ee1d80": {
       "hash": "c1b570cf82cd5d489fef06cd85f566ba077def5901c3b62cd16aec45be904bd4",
@@ -665,11 +665,11 @@
     },
     "monitor:cern-indico-1661009": {
       "hash": "d194f7cec86a5788cc58910e9c2a67812a2762946265f9d04d16bca39a7b7632",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:redbull-live-3f74183bef2d": {
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "twitch-ponce-c2361606aa5cc21a": {
       "hash": "c33593abedf88d84dc190de294606166086be562579d1122806a2b0c4c8b17a7",
@@ -698,7 +698,7 @@
     },
     "monitor:redbull-live-020434f10819": {
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "eurovision-sport-182e51332ec54390": {
       "hash": "5236d7084bd518aca166bd35e69b672d412b1a6d4602e90c313ef3fa363db85a",
@@ -712,7 +712,7 @@
     },
     "monitor:spacex-mission-nrol136": {
       "hash": "afd623b148154a550bb1f644012892cc725dcb383cd68fdf05f1665b09e355bc",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "eurovision-sport-790510e13789492c": {
       "hash": "cb8e480ff7c3fdf547a3f88a298deeda7a075fcbae33f4335cee6051240687bf",
@@ -851,7 +851,7 @@
     },
     "monitor:cern-indico-1754142": {
       "hash": "cf8621a74d424e7adca6705c260e0a65e955c0bf5156e0d664ac0b24c69b40d2",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "twitch-ponce-b4dc2105801ca326": {
       "hash": "063aef2f9059707624a78cd351dfdd8312c66f9567fa8220062a0761eb774468",
@@ -860,19 +860,19 @@
     },
     "monitor:redbull-live-265f397821aa": {
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:redbull-live-85d28dcb2150": {
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:cern-indico-1753449": {
       "hash": "63c7344b1a40169e9861d54f5083d294322d97f9f8253cfe5f42a2281eb94a05",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:redbull-live-a41103152d3d": {
       "hash": "47dc1c970eb622591ce1aaf9dd9dbed6aabd3fdbb6dcff50f62e7ecda9349cfd",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "twitch-ponce-28071be24e5f1f98": {
       "hash": "accd17d613952842f63fd619521efc8cf79c0deb1774559f99c35bd5ddc0dfa6",
@@ -891,63 +891,63 @@
     },
     "monitor:spacex-mission-ussf380": {
       "hash": "afd623b148154a550bb1f644012892cc725dcb383cd68fdf05f1665b09e355bc",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-lnrofficiel": {
       "hash": "4c24755bc2007607251c226e9b7695faa74e8f9d6d20dfce0d6c378b0da5156f",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-wta": {
       "hash": "30182178f4de2a614116a9150576bf1c9957e4aa1b404d8a8abbe7b346cc6ba5",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-atptour": {
       "hash": "8120ee656cfabd6f63386246edf2d88bbbcca460ba743fb25ed8f1f6ac28b916",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-ufc": {
       "hash": "04bb9723c5405fc7cba732e4612a228eea03e9c2f78590452776c340775b94fc",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-ibu": {
       "hash": "9e3eeb6436e6f08a6aeb701ec69e959841a5f16dc620625c1f17a4a0f3a8e428",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-uci": {
       "hash": "d19e966cee4d6dde3614da264787298250069429d6a81dc6fa8d1baa0fea8993",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-worldathletics": {
       "hash": "f827b3f623fb9581d0a1e05ccd462f86725859f25ecf49fdc8c5dc01e9f12454",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-uefa": {
       "hash": "c921534d9fd0cb8c29c539f280f42522bc7d05b90b9e8b4c6e39f5cd173d6893",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-fifa": {
       "hash": "b57cc1435938f536b1dc1b03f896d6edadf5d4b4b580ebc278a80d93c192de85",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-capcomfighters": {
       "hash": "7a85cabc926c84d6906dca54300e533c7abd2d8b469e15f2ab949c25c2d6520e",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-evo": {
       "hash": "cf3b72748e4ba42c5c6680925658a4e867f48f3923d287dc304826d0ee8a595d",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-eurosportfrance": {
       "hash": "75f5a27a3d7ec695b0e17bac64ceb9d6627cf9c6c51289a2a3e974599cd83d89",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-parisgamesweek": {
       "hash": "f2c5f6a5c003e439b44a4c6adf992a2a9ee662a2123a55a6666836ea047727df",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:yt-gamescom": {
       "hash": "1a4bcb25691244cc5fa22f21c9e0dee08659f3daf704096acf229d6d0c5623dc",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "nasa-plus-5d532e3e1ffe313d": {
       "hash": "d2a47ff3d9181a0c06805f0616b879a74f2a603930b8af3fd829a1435021cc18",
@@ -976,7 +976,7 @@
     },
     "monitor:spacex-mission-ng25": {
       "hash": "afd623b148154a550bb1f644012892cc725dcb383cd68fdf05f1665b09e355bc",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "eurovision-sport-6bcfbf53f5795da6": {
       "hash": "8b94cde41fb4f8251d7d5404302cb8dc8923464e8c14b051f855a0ee280d4904",
@@ -1060,11 +1060,11 @@
     },
     "monitor:cern-indico-1755369": {
       "hash": "31ba0b2d73ece562db7a97a84167e8aefa832cc50332b033aedf8a819cefdc4f",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:cern-indico-1756126": {
       "hash": "1d5be8a409291e0ef5f75f774e76d4613523f6ae64b78c3ab3bf86982ef83614",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "twitch-ponce-1038999f3640bfc7": {
       "hash": "c56b6587f6fb4aa81be3744b8e7e33191918adb3326be51075ce2e045aaf1ffa",
@@ -1073,11 +1073,11 @@
     },
     "monitor:cern-indico-1753456": {
       "hash": "809fc3f32f1834e6748c3caccfa5698c995bf9baf09081901ec521900aecf9f9",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "twitch-ponce-0ab824dd6dfb713c": {
       "hash": "9e34f8d6ca6dfa5666358bad2f348590e6cb5558c1846b0ba761443d97ab5878",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "eurovision-sport-424cde80c5344ee5": {
@@ -1092,19 +1092,19 @@
     },
     "monitor:spacex-mission-mdachorus": {
       "hash": "afd623b148154a550bb1f644012892cc725dcb383cd68fdf05f1665b09e355bc",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:redbull-live-89623a290073": {
-      "hash": "9346e1695cc436e9b90872376ec1671ac22addad97390da48b13eb02ff00944e",
-      "checkedDay": "2026-12-07"
+      "hash": "661f6fd82a16cf1f96ef8f21cc938a4f61dc00f4c0ec4c74400c3dcff6f052cf",
+      "checkedDay": "2026-12-08"
     },
     "monitor:redbull-live-c960c0a84102": {
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:redbull-live-986bd5599b7f": {
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "eurovision-sport-3cae0a51929a3e7b": {
       "hash": "88a73eec6e46a4b2ec230ffaee28a8450f0eb734a0395372f9490830b80e5255",
@@ -1127,8 +1127,8 @@
       "editorialDone": false
     },
     "monitor:redbull-live-bc6536b96a06": {
-      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "checkedDay": "2026-12-07"
+      "hash": "8e30226981ace1e2c7ccd59de440423a5aa517777b3aee186ce6f49479608174",
+      "checkedDay": "2026-12-08"
     },
     "eurovision-sport-d6245f4c79ac6ea3": {
       "hash": "a235cf75d9d794df467689cfc51810c3a22a9d6c1a2431a5c38b103d0996c1d3",
@@ -1142,7 +1142,7 @@
     },
     "monitor:cern-indico-1734439": {
       "hash": "fd46c127549a895b3d79fd31d5818f439e5d6905811a1085eec50a9b7d925572",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "eurovision-sport-9ab48e6cca64af0f": {
       "hash": "3092c6a40a9a532ba50d992f901556871e7e4994002d5c0c71f43c2367060d92",
@@ -1301,7 +1301,7 @@
     },
     "twitch-ponce-f678af38909f7bd9": {
       "hash": "af532307ced9d8d09cf347ed2d4d789dce2086f3764aae0cdc71fa35ed6f9c55",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "twitch-ponce-4d7e8f6ed35144f2": {
@@ -1336,15 +1336,15 @@
     },
     "monitor:spacex-mission-nrol132": {
       "hash": "afd623b148154a550bb1f644012892cc725dcb383cd68fdf05f1665b09e355bc",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "monitor:cern-indico-1759041": {
-      "hash": "509e8a6c740f6a872f21f482d47c807dac7a0623d6635c4682859f8b10caf699",
-      "checkedDay": "2026-12-07"
+      "hash": "bae1395f5775170dc8697f22b8591daa87d7c5c6923419dc01345f36ff9a7b2c",
+      "checkedDay": "2026-12-08"
     },
     "twitch-ponce-1878405b4a9f4924": {
       "hash": "40bf70b51a9f31ea6cc302fa7995ba9f2dd66f8525e35c307c883fc7be545e5a",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "eurovision-sport-0f9e06001478a97a": {
@@ -1369,7 +1369,7 @@
     },
     "monitor:spacex-mission-nrol53": {
       "hash": "afd623b148154a550bb1f644012892cc725dcb383cd68fdf05f1665b09e355bc",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "eurovision-sport-a0eeeca7225d8b5f": {
       "hash": "cb66503369c9cc07c68cba82ae492aea8a2c462e6815d6a7165cde4758e1713d",
@@ -1382,12 +1382,12 @@
       "editorialDone": true
     },
     "monitor:redbull-live-c375be115851": {
-      "hash": "a52f27919c3b6719c92ef828232f05d1d43e15d072efbdd794e12941d586b9f8",
-      "checkedDay": "2026-12-07"
+      "hash": "febe66ca8760ae6ffc12409337c56c004fb436dda4585491f193c138c7765e49",
+      "checkedDay": "2026-12-08"
     },
     "monitor:cern-indico-1758642": {
       "hash": "29a5c95c73a874caad202cc859abd90c1ad1008a3c8c1f729c8f82a192adc382",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "eurovision-sport-193fdb3602f6840c": {
       "hash": "3d94e04533be3d604a87c9163e82e883015ffc3edda28130df1ae98803fa9899",
@@ -1406,7 +1406,7 @@
     },
     "monitor:redbull-live-b8d8e9b4ad6c": {
       "hash": "94ab8a4b9831712b4c71b54c10b8145688755ff05589a15b4ec8d6618dfc2925",
-      "checkedDay": "2026-12-07"
+      "checkedDay": "2026-12-08"
     },
     "eurovision-sport-00f0b461bb09b680": {
       "hash": "76c320be76725429e1ae0790ffc0840ce2afb4d5803e6093a0adc63f9c3a5596",
@@ -1445,28 +1445,28 @@
     },
     "eurovision-sport-dae16da5883c3387": {
       "hash": "14f3c9f6e9508c6edd88330ce274a6cbe7b6d9621447ac3d03a4b259ac962a05",
-      "checkedDay": "2026-12-07",
-      "editorialDone": false
+      "checkedDay": "2026-12-08",
+      "editorialDone": true
     },
     "eurovision-sport-33b25fb1a13ee897": {
       "hash": "61880117f51ad727024fadd0666b8afffbb8386377953f70e654f9d36b7bacbc",
-      "checkedDay": "2026-12-07",
-      "editorialDone": false
+      "checkedDay": "2026-12-08",
+      "editorialDone": true
     },
     "eurovision-sport-f169a379d727adda": {
       "hash": "08e3ad53c8f770ead0eaeadc21482f1866fbea45d9ecd1b3dc497402e7333692",
-      "checkedDay": "2026-12-07",
-      "editorialDone": false
+      "checkedDay": "2026-12-08",
+      "editorialDone": true
     },
     "eurovision-sport-ae525291783f145b": {
       "hash": "000638d985fc078a74222bfe46406df0259b228b80018492369e6efc9137d04c",
-      "checkedDay": "2026-12-07",
-      "editorialDone": false
+      "checkedDay": "2026-12-08",
+      "editorialDone": true
     },
     "eurovision-sport-8376313e9fdba2e4": {
       "hash": "33c6365c100495625db5567da247f0bb370acdbe371bb429429e375d582530de",
-      "checkedDay": "2026-12-07",
-      "editorialDone": false
+      "checkedDay": "2026-12-08",
+      "editorialDone": true
     },
     "eurovision-sport-fb2136c5d4ac6e08": {
       "hash": "943c23bdd130444407f8abfcea38c3a7413c6796307b96ce0fdb27cd36f7f25f",
@@ -1485,37 +1485,37 @@
     },
     "eurovision-sport-91668f4a4bb9f11f": {
       "hash": "c3c1bf9e4b567c90ad59c35d30d621da87304d988487311e5eedf3c848b26ece",
-      "checkedDay": "2026-12-07",
-      "editorialDone": false
+      "checkedDay": "2026-12-08",
+      "editorialDone": true
     },
     "eurovision-sport-0a30aa61e70f7838": {
       "hash": "45112d0fe3aec8010084a887215d10af2a8ebf5aea081f8cf3d630513bfd0a45",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": true
     },
     "eurovision-sport-4c2a75da38f5c7ae": {
       "hash": "ca3ec9d296a23fa32f739e753a6fac046ddab7961cfa9aee2cf1641ee328af95",
-      "checkedDay": "2026-12-07",
-      "editorialDone": false
+      "checkedDay": "2026-12-08",
+      "editorialDone": true
     },
     "eurovision-sport-094d911db2e4e16a": {
       "hash": "732f04121166286b5db4e041c3c2cc78163aace046a37b4ce4a1a216d5e8b8bf",
-      "checkedDay": "2026-12-07",
-      "editorialDone": false
+      "checkedDay": "2026-12-08",
+      "editorialDone": true
     },
     "eurovision-sport-10d841f4c4833aa5": {
       "hash": "4576ee324111ef9382f263f20d1fe4bc96ee994b1da2c859a075872522274575",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "eurovision-sport-aca10d348719d690": {
       "hash": "8102e4df7c6d17bb9b6be1e28cf684afcba19bdf20fd02f90c73a67d097efd93",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "eurovision-sport-112b90274145c648": {
       "hash": "32f65a0a26fe60cbdcaec6b6b4cb8215a0663969aa396fe7509549d073e8e192",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "eurovision-sport-a7b5700b5b3ca32c": {
@@ -1555,99 +1555,112 @@
     },
     "eurovision-sport-426ceec6888e3496": {
       "hash": "375501316bdb817cff62d7a6a223ede2d1ab559fd44358495b5ef49fee2e9d97",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "eurovision-sport-c9a6352ece32fad8": {
       "hash": "e962b993037e08b58c8fefac8657c15ac77eae0f61e6e9bc12bf6e03a3558566",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "eurovision-sport-f57870c21c137fdf": {
       "hash": "28ccc925dc1b4ebdf8632facb0e742f2c71961a956445184b4c7829674c2e3f1",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "twitch-domingo-e4d79e34ef3ea21f": {
       "hash": "10c3957b2b7b701638a61e05cc86399d0125cbdd30e2d17295b5359a4107e847",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "twitch-domingo-fbb849e2a0d973e4": {
       "hash": "5e92f645e1f689aa5215adec68bed5e07dedf78c2e827b609c0749cc39b1e2a4",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "twitch-domingo-998086b9794ddf13": {
       "hash": "98e98c5ee553f3755180222ba4e9c4fee338f886ede086e3305c836e8374710f",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "twitch-domingo-497259d5569494ee": {
       "hash": "0265449cd2b9e8a34ecfe0214677942a0c18854722c08d44c9437b4134806505",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "twitch-domingo-26389bb43df2264b": {
       "hash": "940f4d3a9218433c7e6f16fb4b3c47609457abdea3c45c324c0971e720250520",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "twitch-domingo-2c0c2cfa32f946c2": {
       "hash": "b1751a88f261fb9e02f9645e1420051d4209b9687a69e951387b6b976ae07515",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "twitch-domingo-4bc17784e487c7d8": {
       "hash": "aa519306a891cd119f1f41a54ef6ce5ae708fafb45a0d4bc302431dd9d52b789",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "twitch-domingo-8bf6f6c8ff349a2f": {
       "hash": "11412a280d14198f92212b555f44566e408886abc5a8aa2e31717b08d71ff91c",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "twitch-domingo-cb6da34233195eca": {
       "hash": "1e791d3819b921e8522b9026b322ff3149738855ecd83454c940d5943f9f9e2f",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "twitch-domingo-85cfa6e42b829ffc": {
       "hash": "e923ec1290b8eec599e32b3c4e1b89e876fd98a6ffd5e62cd99eaae495404d5f",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "twitch-domingo-dc0a146ca0428aaf": {
       "hash": "c98bb7dfccbb8f87c802ed9684dcbff00fc5033c451ab501cd866bdd8778a5ce",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "twitch-domingo-c68df1894249f31e": {
       "hash": "44e48d28f787b968abccd5a1b77fd788abbd6a19f9b49a9ca0d141419cbba4ca",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "twitch-domingo-3c02e63224175edd": {
       "hash": "b0005c884c0be2c0f96ac3512af4eb3c8c4c3f1fe01e6cef1d45c94e65418e7d",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "twitch-ultia-3359914aabbbf633": {
       "hash": "22369ceb4ce6c0558bcf95baf8dbe6289c97a8e51db85de049933e51bcfaa703",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "twitch-ultia-25c3a47ec8d9129a": {
       "hash": "e51ba881a666d089ba6141728ba94ae7e65a82a71f311bfd2e8993a13b361f68",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     },
     "twitch-ultia-cdbcf18b1834d8fd": {
       "hash": "8d414f0db070a8f5456ab29ab4ba42430c622ea3986b9e32d78da4e43b0325d8",
-      "checkedDay": "2026-12-07",
+      "checkedDay": "2026-12-08",
+      "editorialDone": false
+    },
+    "monitor:spacex-mission-ussf321": {
+      "hash": "afd623b148154a550bb1f644012892cc725dcb383cd68fdf05f1665b09e355bc",
+      "checkedDay": "2026-12-08"
+    },
+    "monitor:cern-indico-1761345": {
+      "hash": "f6fcabaee20395e9091fefcddb101ec370b31064adf859bfe665e7f6174fdf05",
+      "checkedDay": "2026-12-08"
+    },
+    "twitch-ponce-f0c134f4cee4da9d": {
+      "hash": "a3c0b39708a16573764284b23a37fadfb6f715e58477542c37c447daea8d3738",
+      "checkedDay": "2026-12-08",
       "editorialDone": false
     }
   },
-  "llmAttemptDay": "2026-12-07"
+  "llmAttemptDay": "2026-12-08"
 }
